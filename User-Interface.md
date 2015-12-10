@@ -1,5 +1,5 @@
 # User interface
-Julia scripts (located in the **"src"** directory) are used to prepare, manage, and execute top-level builds. For typical usage, the user should not need to modify these. The scripts are controlled through the `hdpm` command interface.
+Julia scripts (located in the **"src"** directory) are used to prepare, manage, and execute top-level builds. For typical usage, the user should not need to modify these. The scripts are controlled through the `hdpm` command line interface.
 
 * **hdpm**
    - Unified interface for managing packages.
