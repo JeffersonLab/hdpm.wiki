@@ -19,7 +19,8 @@ The following instructions assume a user on a `Linux` platform, working in a `tc
 
 ## Installing from source code
 - To modify the build configuration, edit the text files in the "settings" directory
-- `hdpm build sim-recon` to build sim-recon after building its requirements; Rerun this command to see build info.
+- `hdpm build sim-recon` to build sim-recon after building its requirements
+- Rerun the previous command to see build info.
 - `hdpm update sim-recon` to update code, and/or edit sim-recon source code manually
 - `hdpm clean-build sim-recon` to delete previous build products before rebuilding
 
