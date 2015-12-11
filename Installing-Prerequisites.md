@@ -1,0 +1,56 @@
+# Installing prerequisites
+There are a number of packages which must be preinstalled on your system before building sim-recon and its listed dependencies from source code or using the pre-compiled binaries. To install these requirements using your native package manager you must have sudoer privileges. Otherwise you will need to ask your system administrator to install them for you. The following instructions include a few packages which are not true prerequisites but instead recommended packages. On Linux, before running one of the following set of commands you can enter a sudo initial-login shell by typing `sudo -i` and then your password; Don't forget to `exit` this shell when the installation is complete.
+
+## CentOS/RHEL 6
+```
+yum update -y && yum install -y centos-release-SCL epel-release \
+            && yum install -y python27 git make gcc-c++ gcc binutils \
+            libX11-devel libXpm-devel libXft-devel libXext-devel \
+            subversion scons cmake gcc-gfortran imake patch expat-devel \
+            blas-devel lapack-devel openmotif-devel tcsh tar file clang \
+            mysql-devel sqlite-devel fftw-devel bzip2 bzip2-devel emacs \
+            && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a \
+            && ln -s /usr/include/freetype2/freetype /usr/include/freetype
+```
+## CentOS/RHEL 7
+```
+yum update -y && yum install -y epel-release && yum install -y \
+            git make gcc-c++ gcc binutils clang \
+            libX11-devel libXpm-devel libXft-devel libXext-devel \
+            subversion scons cmake gcc-gfortran imake patch expat-devel \
+            mysql-devel fftw-devel bzip2-devel emacs file tar python-devel \
+            blas-devel blas-static lapack-devel lapack-static openmotif-devel \
+            bzip2 tcsh sqlite-devel \
+            && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a \
+            && ln -s /usr/include/freetype2/freetype /usr/include/freetype
+```
+## Ubuntu 14
+```
+apt-get update && apt-get install -y curl git dpkg-dev make g++ gcc binutils \
+    libx11-dev libxpm-dev libxft-dev libxext-dev libfftw3-dev python-dev cmake \
+    scons subversion gfortran xutils-dev libxt-dev liblapack-dev libblas-dev \
+    libmotif-dev expect libgl1-mesa-dev libmysqlclient-dev sqlite3 clang-3.5 \
+    libsqlite3-dev tcsh libbz2-dev libxml-simple-perl libxml-writer-perl \
+    libfile-slurp-perl emacs tar file ca-certificates \
+    && ln -s /usr/bin/make /usr/bin/gmake \
+    && ln -s /usr/lib/liblapack.a /usr/lib/liblapack3.a \
+    && cd /usr/include \
+    && for file in ft2build.h config freetype.h fttypes.h ftsystem.h ftimage.h \
+        fterrors.h ftmoderr.h fterrdef.h; \
+    do ln -s freetype2/$file .; done
+```
+## Fedora 22
+```
+dnf upgrade -y && dnf install -y git make gcc gcc-c++ \
+    binutils clang libX11-devel libXpm-devel libXft-devel libXext-devel \
+    subversion scons cmake gcc-gfortran imake patch expat-devel blas-devel \
+    lapack-devel openmotif-devel tcsh tar file emacs sqlite-devel mysql-devel \
+    fftw-devel bzip2-devel python-devel blas-static lapack-static findutils bzip2 \
+    && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a \
+    && ln -s /usr/include/freetype2/freetype /usr/include/freetype
+```
+## Mac OS X
+cernlib is difficult to build on this platform and it and the simulation parts of sim-recon that depend on it are currently disabled when building on OS X.
+1. Install xcode command-line tools: `xcode-select --install`
+2. Install XQuartz: http://www.xquartz.org
+3. Install SCons: http://www.scons.org 
