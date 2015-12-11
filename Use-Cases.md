@@ -10,6 +10,10 @@ The following instructions assume a user on a `Linux` platform, working in a `tc
 - `git pull`
 - `source setup.csh`
 
+## Getting help with hdpm commands
+- `hdpm` to show available commands
+- `hdpm help <command>` to see usage
+
 ## Installing pre-compiled software
 - `hdpm fetch-dist` (install latest software, rerun to update)
 
