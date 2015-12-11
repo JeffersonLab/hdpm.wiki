@@ -58,4 +58,4 @@ cernlib is difficult to build on this platform, and it and the simulation parts 
 4. [Install GFortran](https://gcc.gnu.org/wiki/GFortranBinaries)
 5. [Install CMake (optional)](https://cmake.org/download/)
 
-Put `scons` and optionally `cmake` into your PATH before using `hdpm` to build packages. By default, the Calibration and Conditions Database package - `ccdb` supports MySQL and SQLite databases. To configure `hdpm` to build `ccdb` without MySQL support, change the build command in "settings/commands.txt" to read `"scons with-mysql=false”`.
+Put `scons` and optionally `cmake` into your PATH before using `hdpm` to build packages. By default, the Calibration and Conditions Database package - `ccdb` supports MySQL and SQLite databases. To configure `hdpm` to build `ccdb` without MySQL support, change its build command in "settings/commands.txt" to read `"scons with-mysql=false”`.
