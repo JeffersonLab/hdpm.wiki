@@ -49,8 +49,13 @@ dnf upgrade -y && dnf install -y git make gcc gcc-c++ \
     && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a \
     && ln -s /usr/include/freetype2/freetype /usr/include/freetype
 ```
-## Mac OS X
-cernlib is difficult to build on this platform and it and the simulation parts of sim-recon that depend on it are currently disabled when building on OS X.
-1. Install xcode command-line tools: `xcode-select --install`
-2. Install XQuartz: http://www.xquartz.org
-3. Install SCons: http://www.scons.org 
+## Mac OS X 10.7+
+cernlib is difficult to build on this platform, and it and the simulation parts of sim-recon that depend on it are currently disabled when building on OS X.
+
+1. Install XCode command-line tools: `xcode-select --install`
+2. [Install XQuartz](http://www.xquartz.org)
+3. [Install SCons](http://www.scons.org)
+4. [Install GFortran](https://gcc.gnu.org/wiki/GFortranBinaries)
+5. [Install CMake (optional)](https://cmake.org/download/)
+
+Put `scons` and optionally `cmake` into your PATH before using `hdpm` to build packages. By default, the Calibration and Conditions Database package - `ccdb` supports MySQL and SQLite databases. To configure `hdpm` to build `ccdb` without MySQL support, change the build command in "settings/commands.txt" to read `"scons with-mysql=false”`.
