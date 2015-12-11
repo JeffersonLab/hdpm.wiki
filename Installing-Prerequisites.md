@@ -1,5 +1,5 @@
 # Installing prerequisites
-There are a number of packages which must be preinstalled on your system before building sim-recon and its listed dependencies from source code or using the pre-compiled binaries. To install these requirements using your native package manager you must have sudoer privileges. Otherwise you will need to ask your system administrator to install them for you. The following instructions include a few packages which are not true prerequisites but instead recommended packages. On `Linux`, before running one of the following set of commands you can enter a sudo initial-login shell by typing `sudo -i` and then your password; Don't forget to `exit` this shell when the installation is complete.
+There are a number of packages which must be preinstalled on your system before building sim-recon and its listed dependencies from source code or using the pre-compiled binaries. To install these requirements using your native package manager you must have sudoer privileges. Otherwise you will need to ask your system administrator to install them for you. The following instructions include a few packages which are not true prerequisites but are instead recommended packages. On `Linux`, before running one of the following set of commands you can enter a sudo initial-login shell by typing `sudo -i` and then your password; Don't forget to `exit` this shell when the installation is complete.
 
 ## CentOS/RHEL 6
 ```
@@ -49,7 +49,7 @@ dnf upgrade -y && dnf install -y git make gcc gcc-c++ \
     && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a \
     && ln -s /usr/include/freetype2/freetype /usr/include/freetype
 ```
-## Mac OS X 10.7+
+## Mac OS X 10.10+
 cernlib is difficult to build on this platform, and it and the simulation parts of sim-recon that depend on it are currently disabled when building on OS X.
 
 1. Install XCode command-line tools: `xcode-select --install`
