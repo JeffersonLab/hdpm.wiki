@@ -25,6 +25,7 @@ yum update -y && yum install -y epel-release && yum install -y \
             && ln -s /usr/include/freetype2/freetype /usr/include/freetype
 ```
 ## Ubuntu 14
+The `for` loop statement, at the end below, needs to be executed in a `bash` shell. If you happen to be running some other shell, first start a bash shell or translate this statement to your shell.
 ```
 apt-get update && apt-get install -y curl git dpkg-dev make g++ gcc binutils \
     libx11-dev libxpm-dev libxft-dev libxext-dev libfftw3-dev python-dev cmake \
