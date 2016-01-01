@@ -9,5 +9,5 @@ The `hdpm v-xml` command is used to replace the versions specified by the curren
  - `hdpm save jlab`
 - Enable builds (e.g. for **hdds** and **sim-recon**) by uncommenting the appropriate lines in "settings/commands.txt"
 - To use the trunk or master branch of a package, change the version number in "settings/versions.txt" to **latest**
-- Save the new settings
+- Save/write the new settings
  - `hdpm save <new id>`
