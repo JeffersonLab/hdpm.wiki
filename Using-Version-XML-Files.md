@@ -1,2 +1,13 @@
 # Using version XML files
-The `hdpm v-xml` command is used to replace the versions specified in the current build settings with the versions contained in a version XML file, and facilitates generating new build templates from the **"master"** template. Those working at JLab will want to make a special template called **"jlab"** as a base template for building against the Hall-D group installations. After running `hdpm select master`, use a version XML file to set the versions of the packages to build with `hdpm v-xml`; To use a version XML file other than the default (https://halldweb.jlab.org/dist/version.xml), specify a url or path as an argument. Next, run `hdpm save jlab`, which creates the base JLab template with all builds disabled and sets all package paths to group installations. To enable building **hdds** and **sim-recon** uncomment the appropriate lines in "settings/commands.txt". Finally, to use the latest versions, change the corresponding versions in "settings/versions.txt" to **"latest"**, and when satisfied with the settings, save them with `hdpm save <new id>` for later use.
+The `hdpm v-xml` command is used to replace the versions specified by the current build settings with the versions contained in a version XML file, and facilitates generating new build templates from the **"master"** template. Those working at JLab will want to make a special template called **"jlab"** as a base template for building against the Hall-D group installations.
+- Overwrite the current settings with the master template
+ - `hdpm select master`
+- Change the package versions to those from a version XML file
+ - `hdpm v-xml` for [default file](https://halldweb.jlab.org/dist/version.xml)
+ - `hdpm v-xml <url or path>` for other files
+- Create the base JLab template with all builds disabled and package paths set to group installations
+ - `hdpm save jlab`
+- Enable builds (e.g. for **hdds** and **sim-recon**) by uncommenting the appropriate lines in "settings/commands.txt"
+- To use the trunk or master branch of a package, change the version number in "settings/versions.txt" to **latest**
+- Save the new settings
+ - `hdpm save <new id>`
