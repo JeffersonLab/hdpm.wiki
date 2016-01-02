@@ -24,6 +24,14 @@ The following instructions assume a user on a `Linux` platform, working in a `tc
 - `hdpm update sim-recon` to update code, and/or edit sim-recon source code manually
 - `hdpm clean-build sim-recon` to delete previous build products before rebuilding
 
+## Building sim-recon against pre-compiled dependencies
+- `hdpm fetch-dist` to fetch/update pre-compiled software
+- `hdpm select master` to overwrite current settings with master template
+- `hdpm save dist` to generate a base template configured with the pre-compiled software
+- Uncomment the hdds/sim-recon lines in the "settings/commands.txt" file
+- `hdpm save <new id>` to save the new settings
+- `hdpm build sim-recon`
+
 ## Setting the runtime environment variables
 - `source <path_to_hdpm>/pkgs/env-setup/hdenv.csh`
 - `source <path_to_hdpm>/pkgs/.dist/env-setup/hdenv.csh` for binary distribution
