@@ -29,7 +29,7 @@ The following instructions assume a user on a `Linux` platform, working in a `tc
 - `hdpm select master` to overwrite current settings with master template
 - `hdpm save dist` to generate a base template configured with the pre-compiled software
 - Uncomment the hdds/sim-recon lines in the "settings/commands.txt" file
-- `hdpm save <new-id>` to save the new settings
+- `hdpm save <template-id>` to save the new settings
 - `hdpm build sim-recon`
 
 ## Setting the runtime environment variables
