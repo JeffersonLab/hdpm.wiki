@@ -10,10 +10,10 @@ Julia scripts (located in the **"src"** directory) are used to prepare, manage, 
     - **usage:** `hdpm help [<command>]`
 * **hdpm select**
    - Select the settings template specified by the identifier **id** for your next build; all scripts will use the settings which have been copied from the templates directory by running this command. If no argument is given, the **master** template will be selected.
-   - **usage:** `hdpm select [<id>]`
+   - **usage:** `hdpm select [<template-id>]`
 * **hdpm save**
     - Save the current build settings as a new template for future builds.
-    - **usage:** `hdpm save <new-id>`
+    - **usage:** `hdpm save <template-id>`
 * **hdpm show**
    - Show the current build settings. 2 optional arguments specify which column of settings to show (**"version"**, **"url"**, **"path"**,**"deps"**, or **"cmds"**) and/or the integer number of spaces between columns. Use no arguments to show both the version and path settings with the default spacing (2 spaces).
    - **usage:** `hdpm show [<column-name>] [<column-spacing>]`
@@ -24,7 +24,7 @@ Julia scripts (located in the **"src"** directory) are used to prepare, manage, 
    - Build all selected packages (fetch them if needed). All packages will be built if no arguments are given. There are also options for building packages according to specifications contained in a build template, version XML file, or a list of package(s) passed as argument(s). Dependencies will be built if not already available. If a package has already been built, this command will display information about the build including how long it took to build, disk use, and the timestamp of when it finished.
    - **usage:** `hdpm build [<pkg>...]`
    - **usage:** `hdpm build [<template-id>]`
-   - **usage:** `hdpm build [<xml-file-url> | <path>]`
+   - **usage:** `hdpm build [<xmlfile-url> | <xmlfile-path>]`
 * **hdpm update**
    - Update SVN and Git packages. For Git packages not set to *latest* (*master* branch), this will checkout and switch to a local branch denoted by the version.
    - **usage:** `hdpm update [<pkg>...]`
@@ -36,8 +36,8 @@ Julia scripts (located in the **"src"** directory) are used to prepare, manage, 
    - **usage:** `hdpm clean-build [<pkg>...]`
 * **hdpm v-xml**
    - Replace the current versions with versions from a version XML file. If no argument is given https://halldweb.jlab.org/dist/version.xml will be used.
-   - **usage:** `hdpm v-xml [<url> | <path>]`
+   - **usage:** `hdpm v-xml [<xmlfile-url> | <xmlfile-path>]`
 * **hdpm fetch-dist**
    - Download a binary distribution of sim-recon and its dependencies and unpack them into the **"[top]/.dist"** directory. The available distribution files can be browsed at https://halldweb.jlab.org/dist. The file corresponding to the latest available commit will be fetched if no argument is given.
-   - **usage:** `hdpm fetch-dist [<url> | <path>]`
    - **usage:** `hdpm fetch-dist [<commit>]`
+   - **usage:** `hdpm fetch-dist [<tarfile-url> | <tarfile-path>]`
