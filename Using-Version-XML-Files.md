@@ -4,10 +4,10 @@ The `hdpm v-xml` command is used to replace the versions specified by the curren
  - `hdpm select master`
 - Change the package versions to those from a version XML file
  - `hdpm v-xml` for [default file](https://halldweb.jlab.org/dist/version.xml)
- - `hdpm v-xml <url or path>` for other files
+ - `hdpm v-xml <url> | <path>` for other files
 - Create the base JLab template with all builds disabled and package paths set to group installations
  - `hdpm save jlab`
 - Enable builds (e.g. for **hdds** and **sim-recon**) by uncommenting the appropriate lines in "settings/commands.txt"
 - To use the trunk or master branch of a package, change the version number in "settings/versions.txt" to **latest**
 - Save/write the new settings
- - `hdpm save <new id>`
+ - `hdpm save <new-id>`
