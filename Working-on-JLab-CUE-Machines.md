@@ -1,5 +1,5 @@
 # Using precompiled software
-The `hdpm v-xml` command is used to replace the versions specified by the current build settings with the versions contained in a version XML file, and facilitates generating new build templates from the **"master"** template. Those working at JLab will want to make a special template called **"jlab"** as a base template for building against the Hall-D group installations.
+The `hdpm v-xml` command is used to replace the versions specified by the current build settings with the versions contained in a version XML file, and facilitates generating new build templates from the **"master"** template. Those working at JLab will want to make a special template called **"jlab"** as a base template for building against the Hall-D group installations (/group/halld/Software/builds).
 - Overwrite the current settings with the master template
  - `hdpm select master`
 - Change the package versions to those from a version XML file
