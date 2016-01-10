@@ -10,7 +10,7 @@ Follow the instructions for your operating system at https://docs.docker.com/eng
 3. `docker pull nathansparks/sim-recon:centos6`
 
 ## Running a sim-recon container
-Create a more convenient (shorter) name/tag by running
+Create a more convenient (shorter) `<name>:<tag>` for the image by running
 ```
 docker tag nathansparks/sim-recon:centos6 sim-recon
 ``` 
@@ -19,7 +19,7 @@ The commands for running a container can grow very long; it is useful to collect
 - Switch to a `bash` shell if needed.
 - `source shortcuts.sh`
 
-To run the software, precede the usual command with the bash function `dock`. Multi-word commands must be enclosed in quotes. Move or copy the input data and config. files into the "data" directory for mounting, and in general, any data that needs to be mounted should be moved or copied to it. Output files will be written to that directory as well.
+To run the software, precede the usual command with the bash function `dock`. Multi-word commands must be enclosed in quotes. Move or copy the input data and config. files into the "data" directory for mounting. Output files will be written to this directory as well.
 ```
 dock "hd_root --config=parms.config hd_rawdata_003185_000.evio"
 ```
