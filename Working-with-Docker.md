@@ -19,7 +19,7 @@ The commands for running a container can grow very long; it is useful to collect
 - Switch to a `bash` shell if needed.
 - `source shortcuts.sh`
 
-To run the software, precede the usual command with the bash function `dock`. Multi-word commands must be enclosed in quotes. Move or copy the input data and config. files into the "data" directory for mounting. Output files will be written to this directory as well.
+To run the software, precede the usual command with the bash function `dock`. Multi-word commands must be enclosed in quotes. Move or copy any input-data and/or config. files into the "data" directory for mounting. Output files will be written to this directory as well.
 ```
 dock "hd_root --config=parms.config hd_rawdata_003185_000.evio"
 ```
