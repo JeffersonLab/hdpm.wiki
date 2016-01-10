@@ -10,18 +10,16 @@ Follow the instructions for your operating system at https://docs.docker.com/eng
 3. `docker pull nathansparks/sim-recon:centos6`
 
 ## Running a sim-recon container
-The commands for running a container can grow very long; it is useful to collect them in a script. In the "docker" directory, there is a script called "shortcuts.sh". First, make a directory for mounting data into a running container, and modify the script to mount this directory:
-- `cd <path_to_hdpm>/docker && mkdir data && cd data`
-- `cp -p ../shortcuts.sh .`
-- Set DATA_DIR to the path of the directory you are currently in.
-- Switch to a `bash` shell if needed.
-- `source shortcuts.sh`
-
 Create a more convenient (shorter) name/tag by running
 ```
 docker tag nathansparks/sim-recon:centos6 sim-recon
 ``` 
-To run the software, precede the usual command with the bash function `dock`. Multi-word commands must be enclosed in quotes. The following example requires the user to put the raw-data and parms.config files into the "data" directory for mounting, and in general, any data that needs to be mounted should be moved into that directory. Output files will be found in that directory as well.
+The commands for running a container can grow very long; it is useful to collect them in a script. In the "docker" directory, there is a script called "shortcuts.sh". Make a directory to use for mounting data into a running container, and source the shortcuts script:
+- `cd <path_to_hdpm>/docker && mkdir data`
+- Switch to a `bash` shell if needed.
+- `source shortcuts.sh`
+
+To run the software, precede the usual command with the bash function `dock`. Multi-word commands must be enclosed in quotes. Move or copy the input data and config. files into the "data" directory for mounting, and in general, any data that needs to be mounted should be moved or copied to it. Output files will be written to that directory as well.
 ```
 dock "hd_root --config=parms.config hd_rawdata_003185_000.evio"
 ```
