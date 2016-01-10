@@ -25,4 +25,6 @@ Docker can also be used to develop sim-recon. First, setup a directory with the 
   ```
 
 Develop sim-recon and build it in a container by running
-- `docker build -t sim-recon:dev .`
+```
+docker build -t sim-recon:dev .
+```
