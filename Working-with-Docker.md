@@ -10,7 +10,19 @@ Follow the instructions for your operating system at https://docs.docker.com/eng
 3. `docker pull nathansparks/sim-recon:centos6`
 
 ## Development
-Docker can also be used to develop sim-recon. The first step is to setup a directory with the source code to be developed and a Dockerfile (for building):
+Docker can also be used to develop sim-recon. First, setup a directory with the source code to be developed and a Dockerfile for building it:
 - `cd <path_to_hdpm>/docker/buildfiles && mkdir dev && cd dev`
 -  `git clone https://github.com/JeffersonLab/sim-recon`
 -  `cp -p ../centos7/Dockerfile .`
+-  Edit the Dockerfile to add your source code when building the image.
+ - Delete or modify the MAINTAINER line.
+ - Insert the following lines following the MAINTAINER or FROM line.
+  ```  
+     USER root
+     ADD sim-recon pkgs/sim-recon
+     RUN chown -R hdpm:hdpm pkgs/sim-recon
+     USER hdpm
+  ```
+
+Develop sim-recon and build it in a container by running
+- `docker build -t sim-recon:dev .`
