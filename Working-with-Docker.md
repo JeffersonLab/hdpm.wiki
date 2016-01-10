@@ -23,8 +23,8 @@ To run the software, precede the usual command with the bash function `dock`. Mu
 ```
 dock "hd_root --config=parms.config hd_rawdata_003185_000.evio"
 ```
-## Development
-Docker can also be used to develop sim-recon. First, setup a directory with the source code to be developed and a Dockerfile for building it:
+## Developing sim-recon
+Docker can also be used as a tool for developing sim-recon. First, setup a directory with the source code to be developed and a Dockerfile for building it:
 - `cd <path_to_hdpm>/docker/buildfiles && mkdir dev && cd dev`
 -  `git clone https://github.com/JeffersonLab/sim-recon`
 -  `cp -p ../centos7/Dockerfile .`
