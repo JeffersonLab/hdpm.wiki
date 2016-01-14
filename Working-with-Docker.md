@@ -15,7 +15,7 @@ Create a more convenient (shorter) `<name>:<tag>` for the image by running
 ```
 docker tag nathansparks/sim-recon sim-recon
 ``` 
-The commands for running a container can grow very long; it is useful to collect them in a script. In the "docker" directory, there is a script called "shortcuts.sh". Make a directory to use for mounting data into a running container, and source the shortcuts script:
+The command for running a container can grow very long; it is useful to wrap it in a bash function. In the "docker" directory, there is a script called "shortcuts.sh". Make a directory to use for mounting data into a running container, and source the shortcuts script:
 - `cd <path_to_hdpm>/docker && mkdir data`
 - Switch to a `bash` shell if needed.
 - `source shortcuts.sh`
