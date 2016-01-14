@@ -7,12 +7,13 @@ Follow the instructions for your operating system at https://docs.docker.com/eng
  - tags: `centos6` and `centos7`
 2. `docker pull nathansparks/sim-recon-deps:<tag>`
  - tags: `ubuntu14` and `fedora22`
-3. `docker pull nathansparks/sim-recon:centos6`
+3. `docker pull nathansparks/sim-recon`
+ - tags: `latest` (CentOS-7)
 
 ## Running a sim-recon container
 Create a more convenient (shorter) `<name>:<tag>` for the image by running
 ```
-docker tag nathansparks/sim-recon:centos6 sim-recon
+docker tag nathansparks/sim-recon sim-recon
 ``` 
 The commands for running a container can grow very long; it is useful to collect them in a script. In the "docker" directory, there is a script called "shortcuts.sh". Make a directory to use for mounting data into a running container, and source the shortcuts script:
 - `cd <path_to_hdpm>/docker && mkdir data`
