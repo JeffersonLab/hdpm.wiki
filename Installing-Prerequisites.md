@@ -63,7 +63,9 @@ brew tap caskroom/cask
 brew cask install xquartz cmake
 brew install scons gcc xerces-c
 ```
-Alternatively, you can manually download packages from the following websites:
+**Important:** If you want to use the OS X binary distribution, you should use `brew` to install `xerces-c` and `gcc` (for gfortran); The packages in the distribution have been built against these particular fixed-location installations, and alternate methods may require additional steps to change install names of dynamic libraries.
+
+Alternatively, you can manually download/install packages from the following websites:
 
 1. [XQuartz](http://www.xquartz.org)
 2. [SCons](http://www.scons.org)
