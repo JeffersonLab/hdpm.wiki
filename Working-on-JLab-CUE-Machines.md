@@ -1,5 +1,6 @@
 # Using precompiled software
-## Quick start with a predefined template
+## Quick start 
+Build `sim-recon` according to the predefined template named `jlab-dev`.
 ```
 hdpm build jlab-dev
 ```
