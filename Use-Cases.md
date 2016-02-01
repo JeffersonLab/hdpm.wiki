@@ -25,6 +25,11 @@ The following instructions assume a user on a `Linux` platform, working in a `tc
 - `hdpm clean-build sim-recon` to delete previous build products before rebuilding
 
 ## Building sim-recon against pre-compiled dependencies
+The quickest way to get started is to utilize the predefined template named `home-dev` to direct your build.
+```
+hdpm build home-dev
+```
+To generate/use a custom build template, follow these steps:
 - `hdpm fetch-dist` to fetch/update pre-compiled software
 - `hdpm select master` to overwrite current settings with master template
 - `hdpm save dist` to generate a base template configured with the pre-compiled software
