@@ -1,4 +1,9 @@
 # Using precompiled software
+## Quick start with a predefined template
+```
+hdpm build jlab-dev
+```
+## Generating/using a custom build template
 The `hdpm v-xml` command is used to replace the versions specified by the current build settings with the versions contained in a version XML file, and facilitates generating new build templates from the **"master"** template. Those working at JLab will want to make a special template called **"jlab"** as a base template for building against the Hall-D group installations (/group/halld/Software/builds). To configure and carry out hdds/sim-recon builds against these preinstalled packages, follow these steps:
 - Overwrite the current settings with the master template.
  - `hdpm select master`
