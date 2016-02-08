@@ -59,7 +59,7 @@ xcode-select --install
 ```
 Next, install [XQuartz](http://www.xquartz.org).
 
-Lastly, install Homebrew by following the instructions at http://brew.sh, and then install the remaining prerequisites:
+Lastly, install Homebrew by following the instructions at http://brew.sh, and use `brew` to install the remaining prerequisites:
 ```
 brew install scons cmake gcc xerces-c
 ```
