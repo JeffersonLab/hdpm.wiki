@@ -57,19 +57,18 @@ The first step is to install the Xcode command-line tools:
 ```
 xcode-select --install
 ```
-Next, install Homebrew by following the instructions at http://brew.sh, and then install the prerequisites:
+Next, install [XQuartz](http://www.xquartz.org).
+
+Lastly, install Homebrew by following the instructions at http://brew.sh, and then install the remaining prerequisites:
 ```
-brew tap caskroom/cask
-brew cask install xquartz cmake
-brew install scons gcc xerces-c
+brew install scons cmake gcc xerces-c
 ```
 **Important:** If you want to use the OS X binary distribution, you should use `brew` to install `xerces-c` and `gcc` (for gfortran); The packages in the distribution have been built against these particular fixed-location installations, and alternate methods may require additional steps to change install names of dynamic libraries.
 
 Alternatively, you can manually download/install packages from the following websites:
 
-1. [XQuartz](http://www.xquartz.org)
-2. [SCons](http://www.scons.org)
-3. [GFortran](https://gcc.gnu.org/wiki/GFortranBinaries)
-4. [CMake (optional)](https://cmake.org/download/)
+1. [SCons](http://www.scons.org)
+2. [GFortran](https://gcc.gnu.org/wiki/GFortranBinaries)
+3. [CMake (optional)](https://cmake.org/download/)
 
 Check that `scons` and optionally `cmake` are in your PATH before using `hdpm` to build packages. By default, the Calibration and Conditions Database package - `ccdb` supports MySQL and SQLite databases. To configure `hdpm` to build `ccdb` without MySQL support, change its build command in "settings/commands.txt" to read `"scons with-mysql=false”`.
