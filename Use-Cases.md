@@ -37,6 +37,6 @@ To generate/use a custom build template, follow these steps:
 - `hdpm save <template-id>` to save the new settings
 - `hdpm build sim-recon`
 
-## Setting the runtime environment variables
+## Setting the Hall-D environment variables
 - `source <path_to_hdpm>/pkgs/env-setup/hdenv.csh`
 - `source <path_to_hdpm>/pkgs/.dist/env-setup/hdenv.csh` for binary distribution
