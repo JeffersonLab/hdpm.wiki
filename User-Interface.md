@@ -4,7 +4,7 @@ Julia scripts (located in the **"src"** directory) are used to prepare, manage, 
 * **hdpm**
    - Unified interface for managing packages.
    - **usage:** `hdpm <command> [<args>]`
-   - **cmds:** `help`, `select`, `save`, `show`, `fetch`, `build`, `update`, `clean`, `clean-build`
+   - **cmds:** `help`, `select`, `save`, `show`, `fetch`, `build`, `update`, `clean`, `clean-build`, `v-xml`, `fetch-dist`
 * **hdpm help**
     - Display available commands or arguments for a particular command.
     - **usage:** `hdpm help [<command>]`
@@ -41,3 +41,5 @@ Julia scripts (located in the **"src"** directory) are used to prepare, manage, 
    - Download a binary distribution of sim-recon and its dependencies and unpack them into the **"[top]/.dist"** directory. The available distribution files can be browsed at https://halldweb.jlab.org/dist. The file corresponding to the latest available commit will be fetched if no argument is given.
    - **usage:** `hdpm fetch-dist [<commit>]`
    - **usage:** `hdpm fetch-dist [<tarfile-url> | <tarfile-path>]`
+   - List available binary distribution tarfiles.
+   - **usage:** `hdpm fetch-dist -l`
