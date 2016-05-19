@@ -24,21 +24,15 @@ yum update -y && yum install -y epel-release && yum install -y \
             && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a \
             && ln -s /usr/include/freetype2/freetype /usr/include/freetype
 ```
-## Ubuntu 14
-The `for` loop statement, at the end below, needs to be executed in a `bash` shell. If you happen to be running some other shell, first start a bash shell or translate this statement to your shell.
+## Ubuntu 14.04/16.04
 ```
 apt-get update && apt-get install -y curl git dpkg-dev make g++ gcc binutils \
     libx11-dev libxpm-dev libxft-dev libxext-dev libfftw3-dev python-dev cmake \
     scons subversion gfortran xutils-dev libxt-dev liblapack-dev libblas-dev \
-    libmotif-dev expect libgl1-mesa-dev libmysqlclient-dev sqlite3 clang-3.5 \
-    libsqlite3-dev tcsh libbz2-dev libxml-simple-perl libxml-writer-perl \
-    libfile-slurp-perl emacs tar file ca-certificates \
+    libmotif-dev expect libgl1-mesa-dev libmysqlclient-dev sqlite3 \
+    libsqlite3-dev tcsh libbz2-dev emacs \
     && ln -s /usr/bin/make /usr/bin/gmake \
-    && ln -s /usr/lib/liblapack.a /usr/lib/liblapack3.a \
-    && cd /usr/include \
-    && for file in ft2build.h config freetype.h fttypes.h ftsystem.h ftimage.h \
-        fterrors.h ftmoderr.h fterrdef.h; \
-    do ln -s freetype2/$file .; done
+    && ln -s /usr/lib/liblapack.a /usr/lib/liblapack3.a
 ```
 ## Fedora 22
 ```
