@@ -1,5 +1,5 @@
 # Use cases
-The following instructions assume a user working in a `tcsh` shell. The hdpm [setup script](https://github.com/JeffersonLab/hdpm/wiki/Package-Manager-Setup) must be sourced from the `hdpm` directory before use.
+The following instructions assume a user working in a `tcsh` shell. The hdpm [setup script](https://github.com/JeffersonLab/hdpm/wiki/Package-Manager-Setup) must be sourced before use.
 
 ## Starting from scratch
 - `git clone https://github.com/JeffersonLab/hdpm`
