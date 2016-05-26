@@ -14,7 +14,7 @@ The `hdpm v-xml` command is used to replace the versions specified by the curren
 - Create the base JLab template with all builds disabled and package paths set to group installations.
  - `hdpm save jlab`
 - Enable building **hdds** and **sim-recon** by uncommenting the appropriate lines in "settings/commands.txt".
-- To use the master branches of these packages, change their version numbers in "settings/versions.txt" to **master**.
+- To use the master branches of these packages, change their versions in "settings/versions.txt" to **master**.
 - Save/write the new settings.
  - `hdpm save <template-id>`
 - Build the enabled packages.
