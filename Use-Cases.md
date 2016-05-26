@@ -25,12 +25,12 @@ The following instructions assume a user working in a `tcsh` shell. The hdpm [se
 - `hdpm clean-build sim-recon` to delete previous build products before rebuilding
 
 ## Building sim-recon against pre-compiled dependencies
-The quickest way to get started is to first install pre-compiled dependencies.
+The quickest way to get started is to first install pre-compiled dependencies, and then to build sim-recon against those dependencies.
 ```
 hdpm install
 hdpm build sim-recon
 ```
 
 ## Setting the Hall-D environment variables
-- `source <path_to_hdpm>/pkgs/env-setup/hdenv.csh`
-- `source <path_to_hdpm>/pkgs/.dist/env-setup/hdenv.csh` for binary distribution
+- `source <path_to_hdpm>/pkgs/env-setup/master.csh`
+- `source <path_to_hdpm>/pkgs/env-setup/dist.csh` for binary distribution
