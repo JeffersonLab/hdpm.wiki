@@ -23,7 +23,7 @@ hdpm install
 hdpm build sim-recon
 ```
 
-## Installing from source code
+## Building sim-recon and its dependencies
 - To modify the build configuration, edit the text files in the "settings" directory
 - `hdpm build sim-recon` to build sim-recon after building its requirements
 - Rerun the previous command to see build info.
