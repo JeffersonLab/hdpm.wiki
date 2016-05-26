@@ -8,7 +8,7 @@ Follow the instructions for your operating system at https://docs.docker.com/eng
 2. `docker pull nathansparks/sim-recon-deps:<tag>`
  - tags: `ubuntu14` and `ubuntu16`
 3. `docker pull nathansparks/sim-recon`
- - tags: `latest` (CentOS-7)
+ - tags: `latest` (CentOS 7)
 
 ## Running a sim-recon container
 Create a more convenient (shorter) `<name>:<tag>` for the image by running
