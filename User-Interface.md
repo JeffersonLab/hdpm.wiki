@@ -38,7 +38,7 @@ Julia scripts (located in the **"src"** directory) are used to prepare, manage, 
    - Replace the current versions with versions from a version XML file. If no argument is given https://halldweb.jlab.org/dist/version.xml will be used.
    - **usage:** `hdpm v-xml [<xmlfile-url> | <xmlfile-path>]`
 * **hdpm install**
-   - Download a binary distribution of sim-recon and its dependencies, unpack them into the **"[top]/.dist"** directory, and then link them into the **"[top]"** directory. The available distribution files can be browsed at https://halldweb.jlab.org/dist. The file corresponding to the latest available commit will be fetched if no argument is given.
+   - Download a binary distribution of sim-recon and its dependencies, unpack it into the **"[top]/.dist"** directory, and link each package into the **"[top]"** directory. The available distribution files can be browsed at https://halldweb.jlab.org/dist. The file corresponding to the latest available commit will be fetched if no argument is given.
    - **usage:** `hdpm install [<commit>]`
    - **usage:** `hdpm install [<tarfile-url> | <tarfile-path>]`
    - List available binary distribution tarfiles.
