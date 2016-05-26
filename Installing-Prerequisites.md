@@ -24,7 +24,7 @@ yum update -y && yum install -y epel-release && yum install -y \
             && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a \
             && ln -s /usr/include/freetype2/freetype /usr/include/freetype
 ```
-## Ubuntu 14.04/16.04
+## Ubuntu 14.04/16.04 LTS
 ```
 apt-get update && apt-get install -y curl git dpkg-dev make g++ gcc binutils \
     libx11-dev libxpm-dev libxft-dev libxext-dev libfftw3-dev python-dev cmake \
@@ -33,16 +33,6 @@ apt-get update && apt-get install -y curl git dpkg-dev make g++ gcc binutils \
     libsqlite3-dev tcsh libbz2-dev emacs \
     && ln -s /usr/bin/make /usr/bin/gmake \
     && ln -s /usr/lib/liblapack.a /usr/lib/liblapack3.a
-```
-## Fedora 22
-```
-dnf upgrade -y && dnf install -y git make gcc gcc-c++ \
-    binutils clang libX11-devel libXpm-devel libXft-devel libXext-devel \
-    subversion scons cmake gcc-gfortran imake patch expat-devel blas-devel \
-    lapack-devel openmotif-devel tcsh tar file emacs sqlite-devel mysql-devel \
-    fftw-devel bzip2-devel python-devel blas-static lapack-static findutils bzip2 \
-    && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a \
-    && ln -s /usr/include/freetype2/freetype /usr/include/freetype
 ```
 ## Mac OS X 10.10+
 cernlib is difficult to build on this platform, and it and the simulation parts of sim-recon that depend on it are currently disabled when building on OS X.
