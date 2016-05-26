@@ -1,5 +1,5 @@
 # User interface
-Julia scripts (located in the **"src"** directory) are used to prepare, manage, and execute top-level builds. For typical usage, the user should not need to modify these. The scripts are controlled through the `hdpm` command line interface.
+Julia scripts (located in the **src** directory) are used to prepare, manage, and execute top-level builds. For typical usage, the user should not need to modify these. The scripts are controlled through the `hdpm` command line interface.
 
 * **hdpm**
    - Unified interface for managing packages.
@@ -15,7 +15,7 @@ Julia scripts (located in the **"src"** directory) are used to prepare, manage, 
     - Save the current build settings as a new template for future builds.
     - **usage:** `hdpm save <template-id>`
 * **hdpm show**
-   - Show the current build settings. 2 optional arguments specify which column of settings to show (**"version"**, **"url"**, **"path"**,**"deps"**, or **"cmds"**) and/or the integer number of spaces between columns. Use no arguments to show both the version and path settings with the default spacing (2 spaces).
+   - Show the current build settings. 2 optional arguments specify which column of settings to show (**version**, **url**, **path**,**deps**, or **cmds**) and/or the integer number of spaces between columns. Use no arguments to show both the version and path settings with the default spacing (2 spaces).
    - **usage:** `hdpm show [<column-name>] [<column-spacing>]`
 * **hdpm fetch**
    - Checkout/clone SVN and Git packages; Download others using **curl**.
@@ -38,7 +38,7 @@ Julia scripts (located in the **"src"** directory) are used to prepare, manage, 
    - Replace the current versions with versions from a version XML file. If no argument is given https://halldweb.jlab.org/dist/version.xml will be used.
    - **usage:** `hdpm v-xml [<xmlfile-url> | <xmlfile-path>]`
 * **hdpm install**
-   - Download a binary distribution of sim-recon and its dependencies, unpack it into the **"[top]/.dist"** directory, and link each package into the **"[top]"** directory. The available distribution files can be browsed at https://halldweb.jlab.org/dist. The file corresponding to the latest available commit will be fetched if no argument is given.
+   - Download a binary distribution of sim-recon and its dependencies, unpack it into the **[top]/.dist** directory, and link each package into the **[top]** directory. The available distribution files can be browsed at https://halldweb.jlab.org/dist. The file corresponding to the latest available commit will be fetched if no argument is given.
    - **usage:** `hdpm install [<commit>]`
    - **usage:** `hdpm install [<tarfile-url> | <tarfile-path>]`
    - List available binary distribution tarfiles.
