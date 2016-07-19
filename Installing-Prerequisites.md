@@ -47,7 +47,7 @@ Next, install [XQuartz](http://www.xquartz.org).
 
 Lastly, install Homebrew by following the instructions at http://brew.sh, and use `brew` to install the remaining prerequisites:
 ```
-brew install scons cmake gcc xerces-c
+brew install scons cmake gcc xerces-c mariadb
 ```
 **Important:** If you want to use the OS X binary distribution, you should use `brew` to install `xerces-c` and `gcc` (for gfortran); The packages in the distribution have been built against these particular fixed-location installations, and alternate methods may require additional steps to change install names of dynamic libraries.
 
