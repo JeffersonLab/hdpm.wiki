@@ -8,7 +8,7 @@ yum update -y && yum install -y centos-release-SCL epel-release \
             && yum install -y python27 git make gcc-c++ gcc binutils \
             libX11-devel libXpm-devel libXft-devel libXext-devel \
             subversion scons cmake gcc-gfortran imake patch expat-devel \
-            blas-devel lapack-devel openmotif-devel tcsh tar file \
+            blas-devel lapack-devel openmotif-devel tcsh tar file clang \
             mysql-devel sqlite-devel fftw-devel bzip2 bzip2-devel emacs \
             devtoolset-3-toolchain \
             && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a \
