@@ -31,7 +31,7 @@ yum update -y && yum install -y epel-release && yum install -y \
 apt-get update && apt-get install -y curl git dpkg-dev make g++ gcc binutils \
     libx11-dev libxpm-dev libxft-dev libxext-dev libfftw3-dev python-dev cmake \
     scons subversion gfortran xutils-dev libxt-dev liblapack-dev libblas-dev \
-    libmotif-dev expect libgl1-mesa-dev libmysqlclient-dev sqlite3 \
+    libmotif-dev expect libgl1-mesa-dev libglew-dev libmysqlclient-dev sqlite3 \
     libsqlite3-dev tcsh libbz2-dev emacs \
     && ln -s /usr/bin/make /usr/bin/gmake \
     && ln -s /usr/lib/liblapack.a /usr/lib/liblapack3.a
