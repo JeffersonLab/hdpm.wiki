@@ -11,8 +11,7 @@ yum update -y && yum install -y centos-release-SCL epel-release \
             blas-devel lapack-devel openmotif-devel tcsh tar file clang \
             mysql-devel sqlite-devel fftw-devel bzip2 bzip2-devel emacs \
             devtoolset-3-toolchain \
-            && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a \
-            && ln -s /usr/include/freetype2/freetype /usr/include/freetype
+            && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a
 ```
 ## CentOS/RHEL 7
 ```
@@ -23,8 +22,7 @@ yum update -y && yum install -y epel-release && yum install -y \
             mysql-devel fftw-devel bzip2-devel emacs file tar python-devel \
             blas-devel blas-static lapack-devel lapack-static openmotif-devel \
             bzip2 tcsh sqlite-devel \
-            && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a \
-            && ln -s /usr/include/freetype2/freetype /usr/include/freetype
+            && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a
 ```
 ## Ubuntu 14.04/16.04 LTS
 ```
