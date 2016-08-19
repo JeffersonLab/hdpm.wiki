@@ -8,7 +8,7 @@ Follow the instructions for your operating system at https://docs.docker.com/eng
 2. `docker pull nathansparks/sim-recon-deps:<tag>`
  - tags: `ubuntu14` and `ubuntu16`
 3. `docker pull nathansparks/sim-recon`
- - tags: `latest` (CentOS 7)
+ - tags: `latest` (CentOS 6)
 
 ## Running a sim-recon container
 Create a more convenient (shorter) `<name>:<tag>` for the image by running
@@ -28,7 +28,7 @@ dock "hd_root --config=parms.config hd_rawdata_003185_000.evio"
 Docker can also be used as a tool for developing sim-recon. First, setup a directory with the source code to be developed and a Dockerfile for building it:
 - `cd <path_to_hdpm>/docker/buildfiles && mkdir dev && cd dev`
 -  `git clone https://github.com/JeffersonLab/sim-recon`
--  `cp -p ../centos7/Dockerfile .`
+-  `cp -p ../centos6/Dockerfile .`
 -  Edit the Dockerfile to add your source code when building the image.
  - Delete or modify the MAINTAINER line.
  - Insert the following lines following the MAINTAINER or FROM line.
