@@ -1,5 +1,5 @@
 # Installing prerequisites
-There are a number of packages which must be preinstalled on your system before building sim-recon and its listed dependencies from source code or using the pre-compiled binaries. To install these requirements using your native package manager you must have sudoer privileges. Otherwise you will need to ask your system administrator to install them for you. The following instructions include a few packages which are not true prerequisites but are instead recommended packages. On `Linux`, before running one of the following sets of commands you need to enter a sudo initial-login shell by typing `sudo -i` and then your password; Don't forget to `exit` this shell when the installation is complete.
+There are a number of packages which must be preinstalled on your system before building sim-recon and its listed dependencies from source code or using the pre-compiled binaries. To install these requirements using your native package manager you must have sudoer privileges. Otherwise you will need to ask your system administrator to install them for you. On `Linux`, before running one of the following sets of commands you need to enter a sudo initial-login shell by typing `sudo -i` and then your password; Don't forget to `exit` this shell when the installation is complete.
 
 ## CentOS/RHEL 6
 ```
