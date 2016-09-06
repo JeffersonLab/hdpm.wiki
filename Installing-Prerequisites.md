@@ -10,8 +10,7 @@ yum update -y && yum install -y centos-release-SCL epel-release \
             subversion scons cmake gcc-gfortran imake patch expat-devel \
             blas-devel lapack-devel openmotif-devel tcsh tar file clang \
             mysql-devel sqlite-devel fftw-devel bzip2 bzip2-devel emacs \
-            devtoolset-3-toolchain \
-            && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a
+            devtoolset-3-toolchain
 ```
 ## CentOS/RHEL 7
 ```
@@ -21,8 +20,7 @@ yum update -y && yum install -y epel-release && yum install -y \
             subversion scons cmake gcc-gfortran imake patch expat-devel \
             mysql-devel fftw-devel bzip2-devel emacs file tar python-devel \
             blas-devel blas-static lapack-devel lapack-static openmotif-devel \
-            bzip2 tcsh sqlite-devel \
-            && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a
+            bzip2 tcsh sqlite-devel
 ```
 ## Ubuntu 14.04/16.04 LTS
 ```
@@ -31,8 +29,7 @@ apt-get update && apt-get install -y curl git dpkg-dev make g++ gcc binutils \
     scons subversion gfortran xutils-dev libxt-dev liblapack-dev libblas-dev \
     libmotif-dev expect libgl1-mesa-dev libglew-dev libmysqlclient-dev sqlite3 \
     libsqlite3-dev tcsh libbz2-dev emacs \
-    && ln -s /usr/bin/make /usr/bin/gmake \
-    && ln -s /usr/lib/liblapack.a /usr/lib/liblapack3.a
+    && ln -s /usr/bin/make /usr/bin/gmake
 ```
 ## Mac OS X 10.10+
 cernlib is difficult to build on this platform, and it and the simulation parts of sim-recon that depend on it are currently disabled when building on OS X.
