@@ -56,7 +56,7 @@ hdpm select --xml https://halldweb.jlab.org/dist/version_1.27.xml
 ## Building sim-recon and its dependencies
 The following cycle is typical in usage of hdpm. 
 
-First you do an initial build, then later you update the source code of sim-recon, and finally you remove the build products before rebuilding.
+First you do an initial build, then you modify or update the source code (repository) of sim-recon, and finally you remove/clean the build products before rebuilding.
 ```
 hdpm build sim-recon
 hdpm update sim-recon
