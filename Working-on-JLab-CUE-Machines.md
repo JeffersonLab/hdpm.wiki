@@ -1,4 +1,9 @@
 # Using precompiled software
+## JLab setup
+To add hdpm version 0.2.0 to your PATH (for csh):
+```
+setenv PATH /group/halld/Software/hdpm/0.2.0/bin:$PATH
+```
 ## Development build
 To build `sim-recon` against latest prebuilt installations of dependencies:
 ```
