@@ -9,11 +9,13 @@ macOS users should replace `linux` with `macOS` in the following commands.
 curl -OL https://halldweb.jlab.org/dist/hdpm/hdpm-0.2.0.linux.tar.gz
 tar xf hdpm-0.2.0.linux.tar.gz
 setenv PATH $PWD/hdpm-0.2.0/bin:$PATH
+setenv GLUEX_TOP /path/to/your/package/directory
 ```
 
 ## JLab setup
 ```
 setenv PATH /group/halld/Software/hdpm/0.2.0/bin:$PATH
+setenv GLUEX_TOP /path/to/your/package/directory
 ```
 
 ## Getting help with hdpm commands
