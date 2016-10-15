@@ -1,8 +1,14 @@
 # Usage
 The following instructions assume a 64-bit Linux user working in a `tcsh` shell.
 
-## Downloading hdpm release 0.2.0 
-This is not necessary on the JLab CUE, see below.
+## hdpm setup
+Downloading hdpm is not necessary on the JLab CUE, see next section below.
+
+You can find download links for the latest release at https://github.com/JeffersonLab/hdpm/releases.
+
+64-bit Linux and macOS binary releases are available.
+
+The following commands are for version `0.2.0`, and include a command to download it from the command line.
 
 macOS users should replace `linux` with `macOS` in the following commands.
 ```
@@ -13,7 +19,7 @@ setenv GLUEX_TOP /path/to/your/package/directory
 ```
 If $GLUEX_TOP is an empty string or unset, hdpm will use the current working directory.
 
-## JLab setup
+## hdpm setup at JLab
 ```
 setenv PATH /group/halld/Software/hdpm/0.2.0/bin:$PATH
 setenv GLUEX_TOP /path/to/your/package/directory
