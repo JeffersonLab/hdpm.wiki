@@ -88,10 +88,11 @@ hdpm build sim-recon
 ```
 
 ## Setting the Hall-D environment variables
+To set up the GlueX environment (default settings id):
 ```
 source $GLUEX_TOP/env-setup/master.csh
 ```
-To only use packages from binary distribution:
+To use sim-recon binary distribution:
 ```
 source $GLUEX_TOP/env-setup/dist.csh
 ```
