@@ -8,7 +8,7 @@ You can find download links for the latest release at https://github.com/Jeffers
 
 64-bit Linux and macOS binaries are available.
 
-The following commands are for version `0.2.0`, and include a command to download it from the command line.
+The following commands set up hdpm version `0.2.0`, and include a command to download it from the command line.
 
 macOS users should replace `linux` with `macOS` in the following commands.
 ```
