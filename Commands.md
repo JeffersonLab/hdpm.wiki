@@ -1,4 +1,4 @@
-# User interface
+# Commands
 
 * **hdpm**
    - Unified interface for managing packages.
