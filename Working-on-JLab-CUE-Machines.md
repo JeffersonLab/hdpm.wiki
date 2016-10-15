@@ -1,6 +1,6 @@
 # Using precompiled software
 ## Development build
-To build `sim-recon` against prebuilt installations of dependencies on JLab CUE:
+To build `sim-recon` against latest prebuilt installations of dependencies:
 ```
 hdpm select --xml jlab-dev
 hdpm build sim-recon
