@@ -3,6 +3,8 @@ The following instructions assume a 64-bit Linux user working in a `tcsh` shell.
 
 ## Downloading hdpm release 0.2.0 
 This is not necessary on the JLab CUE, see below.
+
+macOS users should replace `linux` with `macOS` in the following commands.
 ```
 curl -OL https://halldweb.jlab.org/dist/hdpm/hdpm-0.2.0.linux.tar.gz
 tar xf hdpm-0.2.0.linux.tar.gz
