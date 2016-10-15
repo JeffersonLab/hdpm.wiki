@@ -6,7 +6,7 @@ hdpm is a tool for building Hall-D offline simulation and reconstruction softwar
 
 ## Essential Pages
 - [Installing prerequisites](https://github.com/JeffersonLab/hdpm/wiki/Installing-Prerequisites)
-- [Getting started](https://github.com/JeffersonLab/hdpm/wiki/Use-Cases)
-- [Build configuration](https://github.com/JeffersonLab/hdpm/wiki/Build-Configuration)
-- [User interface](https://github.com/JeffersonLab/hdpm/wiki/User-Interface)
-- [hdpm at JLab](https://github.com/JeffersonLab/hdpm/wiki/Working-on-JLab-CUE-Machines)
+- [Getting started](https://github.com/JeffersonLab/hdpm/wiki/Usage)
+- [Package settings](https://github.com/JeffersonLab/hdpm/wiki/Package-Settings)
+- [Commands](https://github.com/JeffersonLab/hdpm/wiki/Commands)
+- [hdpm at JLab](https://github.com/JeffersonLab/hdpm/wiki/Usage-on-JLab-CUE)
