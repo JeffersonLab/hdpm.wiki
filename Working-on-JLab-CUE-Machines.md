@@ -5,7 +5,7 @@ To build `sim-recon` against latest prebuilt installations of dependencies:
 hdpm select --xml jlab-dev
 hdpm build sim-recon
 ```
-## No build option
+## No-build option
 To use the latest tagged, prebuilt sim-recon:
 ```
 hdpm select --xml jlab
