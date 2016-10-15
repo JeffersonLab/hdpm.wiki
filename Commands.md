@@ -22,7 +22,7 @@
    - **usage:** `hdpm fetch [<pkg>...]`
    - **usage:** `hdpm fetch --xml <xmlfile-url> | <xmlfile-path>`
 * **hdpm build**
-   - Build all selected packages (fetch them if needed). All packages will be built if no arguments are given. There are also options for building packages according to specifications contained in a version XML file, or a list of package(s) passed as argument(s). Dependencies will be built if not already available. If a package has already been built, this command will display information about the build including how long it took to build, disk use, and the timestamp of when it finished.
+   - Build all selected packages (fetch them if needed). All packages will be built if no arguments are given. There are also options for building packages according to specifications contained in a version XML file, or a list of package(s) passed as argument(s). Dependencies will be built if not already available. If a package has already been built, this command will display information about the build, including the duration of the build, disk use, and the timestamp of when it finished.
    - **usage:** `hdpm build [<pkg>...]`
    - **usage:** `hdpm build <dir>`
    - **usage:** `hdpm build --xml <xmlfile-url> | <xmlfile-path>`
