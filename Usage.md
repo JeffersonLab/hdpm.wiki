@@ -11,6 +11,7 @@ tar xf hdpm-0.2.0.linux.tar.gz
 setenv PATH $PWD/hdpm-0.2.0/bin:$PATH
 setenv GLUEX_TOP /path/to/your/package/directory
 ```
+If $GLUEX_TOP is an empty string or unset, hdpm will use the current working directory.
 
 ## JLab setup
 ```
