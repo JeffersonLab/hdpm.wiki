@@ -1,7 +1,7 @@
 # Commands
 
 * **hdpm**
-   - Root command for managing packages.
+   - Root command.
    - **usage:** `hdpm <command> [<args>]`
    - **cmds:** `help`, `select`, `save`, `show`, `fetch`, `build`, `update`, `clean`, `install`, `env`, `run`
 * **hdpm help**
