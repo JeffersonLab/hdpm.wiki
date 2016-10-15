@@ -1,23 +1,14 @@
 # Using precompiled software
-## Quick start 
-Build `sim-recon` according to the predefined template named `jlab-dev`.
+## Development build
+To build `sim-recon` against prebuilt installations of dependencies on JLab CUE:
 ```
-hdpm build jlab-dev
+hdpm select --xml jlab-dev
+hdpm build sim-recon
 ```
-## Generating/using a custom build template
-The `hdpm v-xml` command is used to replace the versions specified by the current build settings with the versions contained in a version XML file, and facilitates generating new build templates from the **"master"** template. Those working at JLab will want to make a special template called **"jlab"** as a base template for building against the Hall-D group installations (/group/halld/Software/builds). To configure and carry out hdds/sim-recon builds against these preinstalled packages, follow these steps:
-- Overwrite the current settings with the master template.
- - `hdpm select master`
-- Change the package versions to those from a version XML file.
- - `hdpm v-xml` for [default file](https://halldweb.jlab.org/dist/version.xml)
- - `hdpm v-xml (<xmlfile-url> or <xmlfile-path>)` for other files
-- Create the base JLab template with all builds disabled and package paths set to group installations.
- - `hdpm save jlab`
-- Enable building **hdds** and **sim-recon** by uncommenting the appropriate lines in "settings/commands.txt".
-- To use the master branches of these packages, change their versions in "settings/versions.txt" to **master**.
-- Save/write the new settings.
- - `hdpm save <template-id>`
-- Build the enabled packages.
- - `hdpm build sim-recon`
-
-All of these steps except the last one are build-configuration steps; They only need to be repeated when changing/updating the preinstalled package versions. 
+## No build option
+To use the latest tagged, prebuilt sim-recon:
+```
+hdpm select --xml jlab
+hdpm env
+source $GLUEX_TOP/env-setup/master.[c]sh
+```
