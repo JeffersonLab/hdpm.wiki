@@ -1,5 +1,5 @@
-# Using precompiled software
-## JLab setup
+# Using group builds on JLab CUE
+## hdpm setup
 To add hdpm version 0.2.0 to your PATH (for csh):
 ```
 setenv PATH /group/halld/Software/hdpm/0.2.0/bin:$PATH
