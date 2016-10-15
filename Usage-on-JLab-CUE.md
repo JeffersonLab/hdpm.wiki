@@ -3,6 +3,7 @@
 To add hdpm version 0.2.0 to your PATH (for csh):
 ```
 setenv PATH /group/halld/Software/hdpm/0.2.0/bin:$PATH
+setenv GLUEX_TOP /path/to/your/package/directory
 ```
 ## Development build
 To build `sim-recon` against latest prebuilt installations of dependencies:
