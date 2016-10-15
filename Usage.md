@@ -6,7 +6,7 @@ Downloading hdpm is not necessary on the JLab CUE, see next section below.
 
 You can find download links for the latest release at https://github.com/JeffersonLab/hdpm/releases.
 
-64-bit Linux and macOS binary releases are available.
+64-bit Linux and macOS binaries are available.
 
 The following commands are for version `0.2.0`, and include a command to download it from the command line.
 
@@ -54,15 +54,25 @@ hdpm select --xml https://halldweb.jlab.org/dist/version_1.27.xml
 ```
 
 ## Building sim-recon and its dependencies
-The following cycle is typical in usage of hdpm. 
+The following cycles are typical in usage of hdpm. 
 
-First you do an initial build, then you modify or update the source code (repository) of sim-recon, and finally you remove/clean the build products before rebuilding.
+First you do an initial build:
 ```
 hdpm build sim-recon
+```
+Then you develop a plugin and build/test it:
+```
+hdpm build sim-recon/src/plugins/Analysis/myplugin
+hdpm clean sim-recon/src/plugins/Analysis/myplugin
+hdpm build sim-recon/src/plugins/Analysis/myplugin
+```
+Next you modify other parts of the code and/or merge the master branch, before cleaning and then rebuilding the whole project:
+```
 hdpm update sim-recon
 hdpm clean sim-recon
 hdpm build sim-recon
 ```
+Then you start on a new line of development.
 
 ## Installing pre-compiled software
 To install the latest prebuilt packages:
@@ -81,7 +91,7 @@ hdpm build sim-recon
 ```
 source $GLUEX_TOP/env-setup/master.csh
 ```
-To use packages from binary distribution:
+To only use packages from binary distribution:
 ```
 source $GLUEX_TOP/env-setup/dist.csh
 ```
