@@ -1,7 +1,7 @@
 # Commands
 
 * **hdpm**
-   - Unified interface for managing packages.
+   - Root command for managing packages.
    - **usage:** `hdpm <command> [<args>]`
    - **cmds:** `help`, `select`, `save`, `show`, `fetch`, `build`, `update`, `clean`, `install`, `env`, `run`
 * **hdpm help**
