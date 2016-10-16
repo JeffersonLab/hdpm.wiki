@@ -54,17 +54,19 @@ hdpm select --xml https://halldweb.jlab.org/dist/version_1.27.xml
 ```
 
 ## Building sim-recon and its dependencies
-The following cycles are typical in usage of hdpm. 
+The following cycles are typical in usage of hdpm.
+
+The intermediate steps of editing and running the code being developed are not indicated in the commands.
 
 First you do an initial build:
 ```
 hdpm build sim-recon
 ```
-Then you develop a plugin and build/test it:
+Then you develop a plugin (for example) and build/test it:
 ```
-hdpm build sim-recon/src/plugins/Analysis/myplugin
-hdpm clean sim-recon/src/plugins/Analysis/myplugin
-hdpm build sim-recon/src/plugins/Analysis/myplugin
+hdpm build sim-recon/master/src/plugins/Analysis/myplugin
+hdpm clean sim-recon/master/src/plugins/Analysis/myplugin
+hdpm build sim-recon/master/src/plugins/Analysis/myplugin
 ```
 Next you modify other parts of the code and/or merge the master branch, before cleaning and then rebuilding the whole project:
 ```
