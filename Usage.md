@@ -56,7 +56,7 @@ hdpm select --xml https://halldweb.jlab.org/dist/version_1.27.xml
 ## Building sim-recon and its dependencies
 The following cycles are typical in usage of hdpm.
 
-The intermediate steps of editing and running the code being developed are not indicated in the commands.
+The intermediate steps of editing and running the code being developed are not indicated in the commands below.
 
 First you do an initial build:
 ```
