@@ -12,7 +12,7 @@ hdpm select --xml jlab-dev
 hdpm build sim-recon
 ```
 ## No-build option
-To use the latest tagged, prebuilt sim-recon:
+To use the latest group build of sim-recon:
 ```
 hdpm select --xml jlab
 hdpm env
