@@ -8,21 +8,21 @@
     - Display available commands or arguments for a particular command.
     - **usage:** `hdpm help [<command>]`
 * **hdpm select**
-   - Select the settings template specified by the identifier **id** for your next build. If no argument is given, the **master** settings will be selected.
+   - Select the package settings specified by the **settings id**. If no argument is given, the **master** (default) settings will be selected.
    - **usage:** `hdpm select [<settings-id>]`
    - **usage:** `hdpm select --xml <xmlfile-url> | <xmlfile-path>`
 * **hdpm save**
-    - Save the current build settings for future builds.
+    - Save the current package settings for later use (to $GLUEX_TOP/.saved-settings/**id**).
     - **usage:** `hdpm save <settings-id>`
 * **hdpm show**
-   - Show the current build settings. An optional argument specifies which field of settings to show (**version**, **url**, **path**, **deps**, or **cmds**). Using no arguments will just show the versions.
+   - Show the current package settings. An optional argument specifies which field of settings to show (**version**, **url**, **path**, **deps**, or **cmds**). Using no arguments will show the versions.
    - **usage:** `hdpm show [<field-name>]`
 * **hdpm fetch**
-   - Checkout/clone SVN and Git packages; Download others using **curl**.
+   - Fetch packages and dependencies.
    - **usage:** `hdpm fetch [<pkg>...]`
    - **usage:** `hdpm fetch --xml <xmlfile-url> | <xmlfile-path>`
 * **hdpm build**
-   - Build all selected packages (fetch them if needed). All packages will be built if no arguments are given. There are also options for building packages according to specifications contained in a version XML file, or a list of package(s) passed as argument(s). Dependencies will be built if not already available. If a package has already been built, this command will display information about the build, including the duration of the build, disk use, and the timestamp of when it finished.
+   - Build all selected packages (fetch them if needed). All packages will be built if no arguments are given. There are also options for building packages according to a specification contained in a version XML file, or a list of package(s) passed as argument(s). Dependencies will be built if not already available. If a package has already been built, this command will display information about the build, including the duration of the build, disk use, and the timestamp of when it finished.
    - **usage:** `hdpm build [<pkg>...]`
    - **usage:** `hdpm build <dir>`
    - **usage:** `hdpm build --xml <xmlfile-url> | <xmlfile-path>`
