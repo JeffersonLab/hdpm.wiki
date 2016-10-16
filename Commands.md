@@ -33,7 +33,7 @@
    - Completely remove build products of selected packages. Only the **ccdb**, **jana**, **hdds**, **gluex_root_analysis**, and **sim-recon** packages are currently supported.
    - **usage:** `hdpm clean [<pkg>...]`
 * **hdpm env**
-   - Print/write the GlueX environment variables.
+   - Print/write the GlueX environment variables (to $GLUEX_TOP/env-setup/**id**.[c]sh).
    - **usage:** `hdpm env [<var>]`
 * **hdpm run**
    - Run a command in the GlueX offline environment.
