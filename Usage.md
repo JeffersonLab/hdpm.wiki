@@ -36,9 +36,9 @@ hdpm help <command>
 ```
 
 ## Package configuration
-Run "hdpm select" to write the default package settings to the **settings** directory.
+Run **hdpm select** to write the default package settings to the $GLUEX_TOP/**settings** directory.
 
-To customize the package settings, edit the JSON files in the **settings** directory. 
+To customize the [package settings](https://github.com/JeffersonLab/hdpm/wiki/Package-Settings), edit the JSON files in the **settings** directory. 
 
 To save your package settings:
 ```
