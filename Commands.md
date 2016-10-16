@@ -17,6 +17,8 @@
 * **hdpm show**
    - Show the current package settings. An optional argument specifies which field of settings to show (**version**, **url**, **path**, **deps**, or **cmds**). Using no arguments will show the versions.
    - **usage:** `hdpm show [<field-name>]`
+   - Show GlueX offline software prerequisites.
+   - **usage:** `hdpm show --prereqs`
 * **hdpm fetch**
    - Fetch packages and dependencies.
    - **usage:** `hdpm fetch [<pkg>...]`
