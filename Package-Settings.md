@@ -1,8 +1,12 @@
 # Package settings
-The top-level directory for installations is set to the $GLUEX_TOP environment variable if it exists.
-Otherwise packages are installed to the current working directory.
+The **GLUEX_TOP** environment variable is used to set the top-level package directory.
+The current working directory will be used if $GLUEX_TOP is an empty string or unset.
 
-The build/fetch of each package can be configured by the following settings in a JSON file, located in the settings directory. To remove a non-core package, delete its settings file.
+Each package can be configured with a JSON file, located in the $GLUEX_TOP/**settings** directory.
+
+To remove a non-core package, delete its settings file.
+
+**Package fields**:
 
 0. **name** : string
     - Name of the package.
@@ -15,12 +19,12 @@ The build/fetch of each package can be configured by the following settings in a
     - URL of each SVN, Git, or other package. If the URL contains the version number of a package, it can be replaced with **[VER]**.
 
 3. **path** : string
-    - Filesystem path of package. If a relative path is given, it will be joined with the $GLUEX_TOP directory before being used. If the path contains the version number and/or *BMS_OSNAME*, they can be replaced by **[VER]** and/or **[OS]**, respectively. 
+    - Filesystem path of package. If a relative path is given, it will be joined with the $GLUEX_TOP directory before being used. If the path contains the version number and/or **BMS_OSNAME**, they can be replaced by **[VER]** and/or **[OS]**, respectively. 
 
-4. **cmds** : list of strings
+4. **cmds** : array of strings
     - List of build/configure commands to run for each package, including configuration options and number of threads to use in each build. All of the essential SCons and Make-based builds are supported at this time; However, for **cernlib** just the 2005 version of the Vogt-64-bit build is supported, and cannot be customized. Setting its commands will have no effect.
 
-5. **deps** : list of strings
+5. **deps** : array of strings
     - List of dependencies to install first.
 
 6. **isPrebuilt** : boolean
