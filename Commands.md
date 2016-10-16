@@ -27,10 +27,10 @@
    - **usage:** `hdpm build <dir>`
    - **usage:** `hdpm build --xml <xmlfile-url> | <xmlfile-path>`
 * **hdpm update**
-   - Update SVN and Git packages. For Git packages not set to *latest* (*master* branch), this will checkout and switch to a local branch denoted by the version.
+   - Update SVN and Git packages. For Git packages not set to **master**, this will checkout and switch to a local branch denoted by the version.
    - **usage:** `hdpm update [<pkg>...]`
 * **hdpm clean**
-   - Completely remove build products of selected packages. Only the  *ccdb*, *jana*, *hdds*, and *sim-recon* packages are currently supported.
+   - Completely remove build products of selected packages. Only the  **ccdb**, **jana**, **hdds**, and **sim-recon** packages are currently supported.
    - **usage:** `hdpm clean [<pkg>...]`
 * **hdpm env**
    - Print/write the GlueX environment variables.
@@ -39,7 +39,7 @@
    - Run a command in the GlueX offline environment.
    - **usage:** `hdpm run [<cmd>]`
 * **hdpm install**
-   - Download a binary distribution of sim-recon and its dependencies, unpack it into the **[top]/.dist** directory, and link each package into the **[top]** directory. The available distribution files can be browsed at https://halldweb.jlab.org/dist. The file corresponding to the latest available commit will be fetched if no argument is given.
+   - Download a binary distribution of sim-recon and its dependencies, unpack it into the $GLUEX_TOP/.dist directory, and link each package into the $GLUEX_TOP directory. The available distribution files can be browsed at https://halldweb.jlab.org/dist. The file corresponding to the latest available commit will be fetched if no argument is given.
    - **usage:** `hdpm install [<commit>]`
    - **usage:** `hdpm install [<tarfile-url> | <tarfile-path>]`
    - List available binary distribution tarfiles.
