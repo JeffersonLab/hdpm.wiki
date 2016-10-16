@@ -27,10 +27,10 @@
    - **usage:** `hdpm build <dir>`
    - **usage:** `hdpm build --xml <xmlfile-url> | <xmlfile-path>`
 * **hdpm update**
-   - Update SVN and Git packages.
+   - Update SVN and Git repositories.
    - **usage:** `hdpm update [<pkg>...]`
 * **hdpm clean**
-   - Completely remove build products of selected packages. Only the  **ccdb**, **jana**, **hdds**, **gluex_root_analysis**, and **sim-recon** packages are currently supported.
+   - Completely remove build products of selected packages. Only the **ccdb**, **jana**, **hdds**, **gluex_root_analysis**, and **sim-recon** packages are currently supported.
    - **usage:** `hdpm clean [<pkg>...]`
 * **hdpm env**
    - Print/write the GlueX environment variables.
