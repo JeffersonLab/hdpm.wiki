@@ -76,14 +76,20 @@ hdpm build sim-recon
 ```
 Then you start on a new line of development.
 
-## Installing pre-compiled software
+## Using the prebuilt sim-recon distribution
+hdpm can install a distribution of prebuilt packages.
+
+This is mainly intended for use outside of the JLab CUE. 
+
+If you are working on the JLab CUE, use the [group builds instead](https://github.com/JeffersonLab/hdpm/wiki/Usage-on-JLab-CUE).  
+
 To install the latest prebuilt packages:
 ```
 hdpm install
 ```
 Rerun this command to update.
 
-## Building sim-recon against pre-compiled dependencies
+To do a development build of sim-recon against the prebuilt dependencies:
 ```
 hdpm install
 hdpm build sim-recon
