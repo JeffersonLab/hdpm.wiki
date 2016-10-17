@@ -10,7 +10,7 @@ To remove a non-core package, delete its settings file.
 
 0. **name** : string
     - Name of the package.
-    - **important**: Do not change the name of a listed package. The default name is used by hdpm.
+    - **important**: Changing the name will have no effect. The default name is used by hdpm.
 
 1. **version** : string
     - Version, SVN revision, or Git tag/branch of the package. Use this setting to control which version of the package is fetched/built. For SVN and Git-repository packages, set the version to **master** to use the most recent revision of the trunk for SVN, or the latest commit on the master branch for Git.
