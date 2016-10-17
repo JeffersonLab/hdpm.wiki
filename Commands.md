@@ -15,7 +15,7 @@
     - Save the current package settings for later use (to $GLUEX_TOP/.saved-settings/**id**).
     - **usage:** `hdpm save <settings-id>`
 * **hdpm show**
-   - Show the current package settings. An optional argument specifies which field of settings to show (**version**, **url**, **path**, **deps**, or **cmds**). Using no arguments will show the versions.
+   - Show the current package settings. An optional argument specifies which field of settings to show (**version**, **url**, **path**, **deps**, **cmds**, or **isPrebuilt**). Using no arguments will show the versions.
    - **usage:** `hdpm show [<field-name>]`
    - Show GlueX offline software prerequisites.
    - **usage:** `hdpm show --prereqs`
