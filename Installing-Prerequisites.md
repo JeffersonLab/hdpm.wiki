@@ -7,7 +7,7 @@ yum update -y && yum install -y centos-release-SCL epel-release \
                                 centos-release-scl-rh \
             && yum install -y python27 git make gcc-c++ gcc binutils \
             libX11-devel libXpm-devel libXft-devel libXext-devel \
-            subversion scons cmake gcc-gfortran imake patch expat-devel \
+            subversion scons gcc-gfortran imake patch expat-devel \
             blas-devel lapack-devel openmotif-devel mysql-devel sqlite-devel \
             fftw-devel bzip2 bzip2-devel tcsh devtoolset-3-toolchain \
             && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a
@@ -17,7 +17,7 @@ yum update -y && yum install -y centos-release-SCL epel-release \
 yum update -y && yum install -y epel-release && yum install -y \
             git make gcc-c++ gcc binutils python-devel \
             libX11-devel libXpm-devel libXft-devel libXext-devel \
-            subversion scons cmake gcc-gfortran imake patch expat-devel \
+            subversion scons gcc-gfortran imake patch expat-devel \
             mysql-devel sqlite-devel fftw-devel bzip2 bzip2-devel tcsh  \
             blas-devel blas-static lapack-devel lapack-static openmotif-devel \
             && ln -s /usr/lib64/liblapack.a /usr/lib64/liblapack3.a
@@ -25,7 +25,7 @@ yum update -y && yum install -y epel-release && yum install -y \
 ## Ubuntu 14.04/16.04 LTS
 ```
 apt-get update && apt-get install -y curl git dpkg-dev make g++ gcc binutils \
-    libx11-dev libxpm-dev libxft-dev libxext-dev libfftw3-dev python-dev cmake \
+    libx11-dev libxpm-dev libxft-dev libxext-dev libfftw3-dev python-dev \
     scons subversion gfortran xutils-dev libxt-dev liblapack-dev libblas-dev \
     libmotif-dev expect libgl1-mesa-dev libglew-dev libmysqlclient-dev sqlite3 \
     libsqlite3-dev tcsh libbz2-dev \
@@ -43,7 +43,7 @@ Next, install [XQuartz](http://www.xquartz.org).
 
 Lastly, install Homebrew by following the instructions at http://brew.sh, and use `brew` to install the remaining prerequisites:
 ```
-brew install scons cmake gcc xerces-c mariadb
+brew install scons cmake gcc mariadb
 ```
 
 Alternatively, you can manually download/install packages from the following websites:
