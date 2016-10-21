@@ -8,20 +8,20 @@ You can find download links for the latest release at https://github.com/Jeffers
 
 64-bit Linux and macOS binaries are available.
 
-The following commands set up hdpm version `0.2.0`, and include a command to download it from the command line.
+The following commands set up hdpm version `0.3.0`, and include a command to download it from the command line.
 
 macOS users should replace `linux` with `macOS` in the following commands.
 ```
-curl -OL https://halldweb.jlab.org/dist/hdpm/hdpm-0.2.0.linux.tar.gz
-tar xf hdpm-0.2.0.linux.tar.gz
-setenv PATH $PWD/hdpm-0.2.0/bin:$PATH
+curl -OL https://halldweb.jlab.org/dist/hdpm/hdpm-0.3.0.linux.tar.gz
+tar xf hdpm-0.3.0.linux.tar.gz
+setenv PATH $PWD/hdpm-0.3.0/bin:$PATH
 setenv GLUEX_TOP /path/to/your/package/directory
 ```
 If $GLUEX_TOP is an empty string or unset, hdpm will use the current working directory.
 
 ## hdpm setup at JLab
 ```
-setenv PATH /group/halld/Software/hdpm/0.2.0/bin:$PATH
+setenv PATH /group/halld/Software/hdpm/0.3.0/bin:$PATH
 setenv GLUEX_TOP /path/to/your/package/directory
 ```
 
