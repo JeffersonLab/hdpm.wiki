@@ -39,7 +39,7 @@ Docker can also be used as a tool for development of sim-recon. First, setup a d
      USER gx
   ```
 
-Write some code, and then build it in a container by running
+Add your code to sim-recon, and then build it in a container by running
 ```
 docker build -t sim-recon:dev .
 ```
