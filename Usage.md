@@ -21,7 +21,7 @@ If $GLUEX_TOP is an empty string or unset, hdpm will use the current working dir
 
 ## hdpm setup at JLab
 ```
-setenv PATH /group/halld/Software/hdpm/0.3.1/bin:$PATH
+setenv PATH /group/halld/Software/hdpm/0.3.2/bin:$PATH
 setenv GLUEX_TOP /path/to/your/package/directory
 ```
 
