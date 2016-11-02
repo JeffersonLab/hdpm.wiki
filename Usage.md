@@ -94,6 +94,9 @@ To do a development build of sim-recon against the prebuilt dependencies:
 hdpm install
 hdpm build sim-recon
 ```
+**Important**: This build option is only suitable on up-to-date machines which have the [listed prerequisites](https://github.com/JeffersonLab/hdpm/wiki/Installing-Prerequisites) installed.
+
+Cluster machines are typically not in this category, and the dependencies need to be installed from source. 
 
 ## Setting the Hall-D environment variables
 To set up the GlueX environment (default settings id):
