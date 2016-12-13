@@ -8,20 +8,20 @@ You can find download links for the latest release at https://github.com/Jeffers
 
 64-bit Linux and macOS binaries are available.
 
-The following commands set up hdpm version `0.3.2`, and include a command to download it from the command line.
+The following commands set up hdpm version `0.4.0`, and include a command to download it from the command line.
 
 macOS users should replace `linux` with `macOS` in the following commands.
 ```
-curl -OL https://halldweb.jlab.org/dist/hdpm/hdpm-0.3.2.linux.tar.gz
-tar xf hdpm-0.3.2.linux.tar.gz
-setenv PATH $PWD/hdpm-0.3.2/bin:$PATH
+curl -OL https://halldweb.jlab.org/dist/hdpm/hdpm-0.4.0.linux.tar.gz
+tar xf hdpm-0.4.0.linux.tar.gz
+setenv PATH $PWD/hdpm-0.4.0/bin:$PATH
 setenv GLUEX_TOP /path/to/your/package/directory
 ```
 If $GLUEX_TOP is an empty string or unset, hdpm will use the current working directory.
 
 ## hdpm setup at JLab
 ```
-setenv PATH /group/halld/Software/hdpm/0.3.2/bin:$PATH
+setenv PATH /group/halld/Software/hdpm/0.4.0/bin:$PATH
 setenv GLUEX_TOP /path/to/your/package/directory
 ```
 
@@ -36,7 +36,10 @@ hdpm help <command>
 ```
 
 ## Package configuration
-Run **hdpm select** to write the default package settings to the $GLUEX_TOP/**settings** directory.
+To write the default package settings to the $GLUEX_TOP/**settings** directory:
+```
+hdpm select master
+```
 
 To customize the [package settings](https://github.com/JeffersonLab/hdpm/wiki/Package-Settings), edit the JSON files in the **settings** directory. 
 
@@ -50,7 +53,7 @@ hdpm select <settings-id>
 ```
 To set your versions using a version XMLfile:
 ```
-hdpm select --xml https://halldweb.jlab.org/dist/version_1.27.xml
+hdpm select --xml https://halldweb.jlab.org/dist/version_1.30.xml
 ```
 
 ## Building sim-recon and its dependencies
