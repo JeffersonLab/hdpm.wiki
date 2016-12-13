@@ -1,8 +1,8 @@
 # Using group builds on JLab CUE
 ## hdpm setup
-To add hdpm version 0.3.2 to your PATH, and set your package directory (for csh):
+To add hdpm version 0.4.0 to your PATH, and set your package directory (for csh):
 ```
-setenv PATH /group/halld/Software/hdpm/0.3.2/bin:$PATH
+setenv PATH /group/halld/Software/hdpm/0.4.0/bin:$PATH
 setenv GLUEX_TOP /path/to/your/package/directory
 ```
 ## Development build
