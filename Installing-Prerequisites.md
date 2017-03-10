@@ -28,7 +28,7 @@ apt-get update && apt-get install -y curl git dpkg-dev make g++ gcc binutils \
     libx11-dev libxpm-dev libxft-dev libxext-dev libfftw3-dev python-dev \
     scons subversion gfortran xutils-dev libxt-dev liblapack-dev libblas-dev \
     libmotif-dev expect libgl1-mesa-dev libglew-dev libmysqlclient-dev sqlite3 \
-    libsqlite3-dev tcsh libbz2-dev \
+    libsqlite3-dev tcsh libbz2-dev libboost-python-dev libxmu-dev libxi-dev \
     && ln -s /usr/bin/make /usr/bin/gmake \
     && ln -s /usr/lib/liblapack.a /usr/lib/liblapack3.a
 ```
