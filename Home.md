@@ -5,8 +5,8 @@ hdpm is a tool for building Hall-D offline simulation and reconstruction softwar
 `cmake`, `xerces-c`, `cernlib`, `root`, `amptools`, `geant4`, `evio`, `rcdb`, `ccdb`, `jana`, `hdds`, `sim-recon`,  `hdgeant4`, `gluex_root_analysis`
 
 ## Essential Pages
+- [hdpm at JLab](https://github.com/JeffersonLab/hdpm/wiki/Usage-on-JLab-CUE)
 - [Installing prerequisites](https://github.com/JeffersonLab/hdpm/wiki/Installing-Prerequisites)
 - [Getting started](https://github.com/JeffersonLab/hdpm/wiki/Usage)
 - [Package settings](https://github.com/JeffersonLab/hdpm/wiki/Package-Settings)
 - [Commands](https://github.com/JeffersonLab/hdpm/wiki/Commands)
-- [hdpm at JLab](https://github.com/JeffersonLab/hdpm/wiki/Usage-on-JLab-CUE)
