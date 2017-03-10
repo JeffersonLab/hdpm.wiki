@@ -33,7 +33,7 @@ apt-get update && apt-get install -y curl git dpkg-dev make g++ gcc binutils \
     && ln -s /usr/lib/liblapack.a /usr/lib/liblapack3.a
 ```
 ## Mac OS X 10.10+
-cernlib and the simulation parts of sim-recon that depend on it are disabled when building on OS X.
+cernlib and the simulation parts of sim-recon that depend on it are disabled on macOS.
 
 The first step is to install the Xcode command-line tools:
 ```
