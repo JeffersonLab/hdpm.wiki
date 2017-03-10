@@ -33,7 +33,7 @@ apt-get update && apt-get install -y curl git dpkg-dev make g++ gcc binutils \
     && ln -s /usr/lib/liblapack.a /usr/lib/liblapack3.a
 ```
 ## Mac OS X 10.10+
-cernlib is difficult to build on this platform, and it and the simulation parts of sim-recon that depend on it are currently disabled when building on OS X.
+cernlib and the simulation parts of sim-recon that depend on it are disabled when building on OS X.
 
 The first step is to install the Xcode command-line tools:
 ```
@@ -52,4 +52,4 @@ Alternatively, you can manually download/install packages from the following web
 2. [GFortran](https://gcc.gnu.org/wiki/GFortranBinaries)
 3. [CMake](https://cmake.org/download/)
 
-Check that `scons` and, optionally, `cmake` are in your PATH before using `hdpm` to build packages.
+Check that `scons` and `cmake` are in your PATH before using `hdpm` to build packages.
