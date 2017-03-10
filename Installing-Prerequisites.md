@@ -52,4 +52,4 @@ Alternatively, you can manually download/install packages from the following web
 2. [GFortran](https://gcc.gnu.org/wiki/GFortranBinaries)
 3. [CMake](https://cmake.org/download/)
 
-Check that `scons` and, optionally, `cmake` are in your PATH before using `hdpm` to build packages. By default, the Calibration and Conditions Database package - `ccdb` supports MySQL and SQLite databases. To configure `hdpm` to build `ccdb` without MySQL support, change its build command in "settings/commands.txt" to read `"scons with-mysql=false”`.
+Check that `scons` and, optionally, `cmake` are in your PATH before using `hdpm` to build packages.
