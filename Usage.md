@@ -1,29 +1,48 @@
 # Usage
-The following instructions assume a 64-bit Linux user working in a `tcsh` shell.
+The following instructions assume a 64-bit Linux user working in a `tcsh` shell, but `bash` is also supported.
 
-## hdpm setup
-Downloading hdpm is not necessary on the JLab CUE, see next section below.
-
+## Package directory setup
+`GLUEX_TOP` is a required environment variable, and is used by `hdpm` to set the package directory. It is recommended to add it to your startup script for convenience. This variable will be used throughout the instructions.
+```
+setenv GLUEX_TOP /path/to/your/package/directory
+```
+## hdpm installation
 You can find download links for the latest release at https://github.com/JeffersonLab/hdpm/releases.
 
 64-bit Linux and macOS binaries are available.
 
-The following commands set up hdpm version `0.4.0`, and include a command to download it from the command line.
+The following commands install hdpm version `0.6.0`, and include a command to download it from the command line.
 
 macOS users should replace `linux` with `macOS` in the following commands.
 ```
-curl -OL https://halldweb.jlab.org/dist/hdpm/hdpm-0.4.0.linux.tar.gz
-tar xf hdpm-0.4.0.linux.tar.gz
-setenv PATH $PWD/hdpm-0.4.0/bin:$PATH
-setenv GLUEX_TOP /path/to/your/package/directory
+cd $GLUEX_TOP && mkdir -p .hdpm
+curl -OL https://halldweb.jlab.org/dist/hdpm/hdpm-0.6.0.linux.tar.gz
+tar xf hdpm-0.6.0.linux.tar.gz -C .hdpm --strip-components=1
+rm hdpm-0.6.0.linux.tar.gz
 ```
-If $GLUEX_TOP is an empty string or unset, hdpm will use the current working directory.
+To put hdpm in your PATH:
+```
+source .hdpm/setup.csh
+```
 
-## hdpm setup at JLab
+## hdpm setup
+Add `GLUEX_TOP` and `HALLD_MY` (optional) to your startup script (or equivalent).
+
+Add the hdpm binary to your PATH in that same script:
 ```
-setenv PATH /group/halld/Software/hdpm/0.4.0/bin:$PATH
-setenv GLUEX_TOP /path/to/your/package/directory
+setenv PATH $GLUEX_TOP/.hdpm/bin:$PATH 
 ```
+
+Alternatively, you can use $GLUEX_TOP/.hdpm/setup.csh to set up your initial environment.
+
+## Updating hdpm
+Starting with `hdpm 0.6.0`, update hdpm to the latest release with
+```
+hdpm selfupdate
+```
+This command updates the binary in the $GLUEX_TOP/.hdpm/bin directory.
+
+Use `hdpm version` to verify that the new version is first in your PATH (rehash if needed).
 
 ## Getting help with hdpm commands
 To show available commands:
@@ -36,7 +55,7 @@ hdpm help <command>
 ```
 
 ## Package configuration
-To write the default package settings to the $GLUEX_TOP/**settings** directory:
+To write the default package settings to the $GLUEX_TOP/.hdpm/**settings** directory:
 ```
 hdpm select master
 ```
@@ -101,9 +120,9 @@ hdpm build sim-recon
 ## Setting the Hall-D environment variables
 To set up the GlueX environment (default settings id):
 ```
-source $GLUEX_TOP/env-setup/master.csh
+source $GLUEX_TOP/.hdpm/env/master.csh
 ```
 To use sim-recon binary distribution:
 ```
-source $GLUEX_TOP/env-setup/dist.csh
+source $GLUEX_TOP/.hdpm/env/dist.csh
 ```
