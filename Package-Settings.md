@@ -1,10 +1,9 @@
 # Package settings
 The **GLUEX_TOP** environment variable is used to set the top-level package directory.
-The current working directory will be used if $GLUEX_TOP is an empty string or unset.
 
-Each package can be configured with a JSON file, located in the $GLUEX_TOP/**settings** directory.
+Each package can be configured with a JSON file, located in the $GLUEX_TOP/.hdpm/**settings** directory.
 
-To remove a non-core package, delete its settings file.
+To remove a non-core package, delete its settings file or use the `hdpm rm` command.
 
 **Package fields**:
 
@@ -29,4 +28,4 @@ To remove a non-core package, delete its settings file.
 
 6. **isPrebuilt** : boolean
     - Set to true if the package is prebuilt or to disable its build.
-   
+

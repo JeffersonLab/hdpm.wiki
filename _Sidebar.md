@@ -1,0 +1,6 @@
+[hdpm at JLab](https://github.com/JeffersonLab/hdpm/wiki/Usage-on-JLab-CUE)
+[Installing Prerequisites](https://github.com/JeffersonLab/hdpm/wiki/Installing-Prerequisites)
+[Getting Started](https://github.com/JeffersonLab/hdpm/wiki/Usage)
+[Package Settings](https://github.com/JeffersonLab/hdpm/wiki/Package-Settings)
+[Commands](https://github.com/JeffersonLab/hdpm/wiki/Commands)
+[Working with Docker](https://github.com/JeffersonLab/hdpm/wiki/Working-with-Docker)
