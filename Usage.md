@@ -11,7 +11,9 @@ You can find download links for the latest release at https://github.com/Jeffers
 
 64-bit Linux and macOS binaries are available.
 
-The following commands install `hdpm 0.6.0`, and include a command to download it from the command line. If you have already installed `hdpm 0.6.0` or later, you can proceed to the next section.
+The following commands install `hdpm 0.6.0` to the $GLUEX_TOP/.hdpm directory. 
+
+If you have already installed `hdpm 0.6.0` or later, you can proceed to the next section.
 
 macOS users should replace `linux` with `macOS` in the following commands.
 ```
