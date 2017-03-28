@@ -28,7 +28,7 @@ dock "hd_root --config=parms.config hd_rawdata_003185_000.evio"
 Docker can also be used as a tool for development of sim-recon. First, setup a directory with the source code to be developed and a Dockerfile for building it:
 - `cd <path_to_hdpm>/docker/buildfiles && mkdir dev && cd dev`
 -  `git clone https://github.com/JeffersonLab/sim-recon`
--  `cp -p ../centos6/Dockerfile .`
+-  `cp -p ../centos7/Dockerfile .`
 -  Edit the Dockerfile to add your source code when building the image.
  - Delete or modify the MAINTAINER line.
  - Insert the following lines following the MAINTAINER or FROM line.
