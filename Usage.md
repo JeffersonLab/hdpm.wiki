@@ -2,7 +2,7 @@
 The following instructions assume a 64-bit Linux user working in a `tcsh` shell, but `bash` is also supported.
 
 ## Package directory setup
-The `GLUEX_TOP` environment variable is used by `hdpm` as the package directory, and thus must be set before use. It is recommended to add it to your startup script (or equivalent) for convenience.
+The `GLUEX_TOP` environment variable is used by `hdpm` as the package directory, and thus must be set prior to using hdpm. It is recommended to add it to your startup script (or equivalent) for convenience.
 ```
 setenv GLUEX_TOP /path/to/your/package/directory
 ```
