@@ -11,7 +11,7 @@ You can find download links for the latest release at https://github.com/Jeffers
 
 64-bit Linux and macOS binaries are available.
 
-The following commands install hdpm version `0.6.0`, and include a command to download it from the command line. If your current version of hdpm is `0.6.0` or later, you can proceed to the next section.
+The following commands install `hdpm 0.6.0`, and include a command to download it from the command line. If you have already installed `hdpm 0.6.0` or later, you can proceed to the next section.
 
 macOS users should replace `linux` with `macOS` in the following commands.
 ```
@@ -54,8 +54,18 @@ To see usage:
 hdpm help <command>
 ```
 
+For online access to help messages, see the [Commands](https://github.com/JeffersonLab/hdpm/wiki/Commands) page.
+
+## Installing prerequisites
+If you are doing an initial build on a new system or otherwise think you could be missing prerequisites, see [Installing Prerequisites](https://github.com/JeffersonLab/hdpm/wiki/Installing-Prerequisites).
+
+Show prerequisites by running
+```
+hdpm show -p
+```
+
 ## Package configuration
-If you are working on the JLab CUE, go to the [Usage on JLab CUE](https://github.com/JeffersonLab/hdpm/wiki/Usage-on-JLab-CUE) page and follow the instructions for selecting a group build.
+If you are working on the JLab CUE, please visit the [Usage on JLab CUE](https://github.com/JeffersonLab/hdpm/wiki/Usage-on-JLab-CUE) page for instructions.
 
 To write the default package settings to the $GLUEX_TOP/.hdpm/**settings** directory:
 ```
