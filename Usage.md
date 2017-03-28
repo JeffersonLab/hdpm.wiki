@@ -55,6 +55,8 @@ hdpm help <command>
 ```
 
 ## Package configuration
+If you are working on the JLab CUE, go to the [Usage on JLab CUE](https://github.com/JeffersonLab/hdpm/wiki/Usage-on-JLab-CUE) page and follow the instructions for selecting a group build.
+
 To write the default package settings to the $GLUEX_TOP/.hdpm/**settings** directory:
 ```
 hdpm select master
