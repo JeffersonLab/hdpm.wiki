@@ -11,7 +11,7 @@ You can find download links for the latest release at https://github.com/Jeffers
 
 64-bit Linux and macOS binaries are available.
 
-The following commands install hdpm version `0.6.0`, and include a command to download it from the command line.
+The following commands install hdpm version `0.6.0`, and include a command to download it from the command line. If your current version of hdpm is `0.6.0` or later, you can proceed to the next section.
 
 macOS users should replace `linux` with `macOS` in the following commands.
 ```
@@ -33,7 +33,7 @@ Add the hdpm binary to your PATH in that same script:
 setenv PATH $GLUEX_TOP/.hdpm/bin:$PATH 
 ```
 
-Alternatively, you can use $GLUEX_TOP/.hdpm/setup.csh to set up your initial environment.
+Alternatively, you can source $GLUEX_TOP/.hdpm/setup.csh to set up your initial environment.
 
 ## Updating hdpm
 Starting with `hdpm 0.6.0`, update hdpm to the latest release with
@@ -42,7 +42,7 @@ hdpm selfupdate
 ```
 This command updates the binary in the $GLUEX_TOP/.hdpm/bin directory.
 
-Use `hdpm version` to verify that the new version is first in your PATH (rehash if needed).
+Run `hdpm version` to verify that the new version is first in your PATH (rehash if needed).
 
 ## Getting help with hdpm commands
 To show available commands:
@@ -117,7 +117,8 @@ hdpm install
 hdpm build sim-recon
 ```
 
-## Setting the Hall-D environment variables
+## Setting Hall-D environment variables 
+### Method 1
 To set up the GlueX environment (default settings id):
 ```
 source $GLUEX_TOP/.hdpm/env/master.csh
@@ -125,4 +126,15 @@ source $GLUEX_TOP/.hdpm/env/master.csh
 To use sim-recon binary distribution:
 ```
 source $GLUEX_TOP/.hdpm/env/dist.csh
+```
+### Method 2
+To set or unset GlueX env variables:
+```
+eval "`hdpm env`"
+eval "`hdpm env -u`"
+```
+For bash:
+```
+eval "$(hdpm env)"
+eval "$(hdpm env -u)"
 ```
