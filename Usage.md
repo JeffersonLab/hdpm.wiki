@@ -140,7 +140,7 @@ To use sim-recon binary distribution:
 source $GLUEX_TOP/.hdpm/env/dist.csh
 ```
 ### Method 2
-To set or unset GlueX env variables:
+To set or unset (-u option) GlueX env variables:
 ```
 eval "`hdpm env`"
 eval "`hdpm env -u`"
