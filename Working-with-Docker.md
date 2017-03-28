@@ -1,14 +1,14 @@
 # Working with Docker
-`hdpm` uses [Docker](https://www.docker.com/what-docker) as a tool for packaging Linux binaries for CentOS 6/7 and Ubuntu 14.04/16.04 LTS. sim-recon and its dependencies are built inside a Docker container, starting from a Linux-distribution base image, and then the relevant binaries are extracted into a tarfile. The Dockerfiles and scripts used to carry this out are located in the "docker" directory. The images resulting from these builds are publicly available at either [Docker Hub](https://docs.docker.com/docker-hub/) or [Quay](https://quay.io). At Docker Hub, there is one repository for dependencies (sim-recon-deps) and one for an automated build of sim-recon (sim-recon). There is another sim-recon-deps repository at Quay that holds additional Linux-distribution tags. The available tags at each repository are listed below.
+`hdpm` uses [Docker](https://www.docker.com/what-docker) as a tool for packaging Linux binaries for CentOS 6/7 and Ubuntu 16.04 LTS. sim-recon and its dependencies are built inside a Docker container, starting from a Linux-distribution base image, and then the relevant binaries are extracted into a tarfile. The Dockerfiles and scripts used to carry this out are located in the "docker" directory. The images resulting from these builds are publicly available at either [Docker Hub](https://docs.docker.com/docker-hub/) or [Quay](https://quay.io). The dependencies  and full-installation are at repositories named `sim-recon-deps` and `sim-recon`, respectively. The available tags at each repository are listed below.
 ## Installing Docker
 Follow the instructions for your operating system at https://docs.docker.com/engine/installation/.
 ## Pulling images from repositories
 1. `docker pull quay.io/nathansparks/sim-recon-deps:<tag>`
  - tags: `centos6` and `centos7`
 2. `docker pull nathansparks/sim-recon-deps:<tag>`
- - tags: `ubuntu14` and `ubuntu16`
+ - tags: `ubuntu16`
 3. `docker pull nathansparks/sim-recon`
- - tags: `latest` (CentOS 6)
+ - tags: `latest` (CentOS 7)
 
 ## Running a sim-recon container
 Create a more convenient (shorter) `<name>:<tag>` for the image by running
