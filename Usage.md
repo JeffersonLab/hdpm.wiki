@@ -56,7 +56,7 @@ To see usage:
 hdpm help <command>
 ```
 
-For online access to help messages, see the [Commands](https://github.com/JeffersonLab/hdpm/wiki/Commands) page.
+For online access to help messages, see the [Commands](https://github.com/JeffersonLab/hdpm/wiki/hdpm) page.
 
 ## Installing prerequisites
 If you are doing an initial build on a new system or otherwise think you could be missing prerequisites, see [Installing Prerequisites](https://github.com/JeffersonLab/hdpm/wiki/Installing-Prerequisites).
