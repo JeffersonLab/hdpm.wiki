@@ -1,10 +1,4 @@
 # Using group builds on JLab CUE
-## hdpm setup
-To add hdpm version 0.4.0 to your PATH, and set your package directory (for csh):
-```
-setenv PATH /group/halld/Software/hdpm/0.4.0/bin:$PATH
-setenv GLUEX_TOP /path/to/your/package/directory
-```
 ## Development build
 To build `sim-recon` against the latest group builds of dependencies:
 ```
@@ -15,6 +9,6 @@ hdpm build sim-recon
 To use the latest group build of sim-recon:
 ```
 hdpm select --xml jlab
-hdpm env
-source $GLUEX_TOP/env-setup/master.[c]sh
+hdpm env -w
+source $GLUEX_TOP/.hdpm/env/master.[c]sh
 ```
