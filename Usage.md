@@ -144,8 +144,8 @@ source $GLUEX_TOP/.hdpm/env/dist.csh
 ### Method 2
 To set or unset (-u option) GlueX env variables:
 ```
-eval "`hdpm env`"
-eval "`hdpm env -u`"
+eval `hdpm env`
+eval `hdpm env -u`
 ```
 For bash:
 ```
