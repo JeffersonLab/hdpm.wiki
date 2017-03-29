@@ -1,4 +1,4 @@
-# Usage
+# Getting started
 The following instructions assume a 64-bit Linux user working in a `tcsh` shell, but `bash` is also supported.
 
 ## Package directory setup
