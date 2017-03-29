@@ -3,7 +3,7 @@ The **GLUEX_TOP** environment variable is used to set the top-level package dire
 
 Each package can be configured with a JSON file, located in the $GLUEX_TOP/.hdpm/**settings** directory.
 
-To remove a non-core package, delete its settings file or use the `hdpm rm` command.
+To remove a non-core package, delete its settings file or use the [hdpm rm](https://github.com/JeffersonLab/hdpm/wiki/hdpm-rm) command.
 
 **Package fields**:
 
@@ -28,4 +28,3 @@ To remove a non-core package, delete its settings file or use the `hdpm rm` comm
 
 6. **isPrebuilt** : boolean
     - Set to true if the package is prebuilt or to disable its build.
-
