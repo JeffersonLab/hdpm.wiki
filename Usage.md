@@ -9,7 +9,7 @@ setenv GLUEX_TOP /path/to/your/package/directory
 ## hdpm installation
 You can find download links for the latest release at https://github.com/JeffersonLab/hdpm/releases.
 
-64-bit Linux and macOS binaries are available.
+x86-64 Linux and macOS binaries are available.
 
 The following commands install `hdpm 0.6.1` to the $GLUEX_TOP/.hdpm directory. 
 
