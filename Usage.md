@@ -11,16 +11,16 @@ You can find download links for the latest release at https://github.com/Jeffers
 
 x86-64 Linux and macOS binaries are available.
 
-The following commands install `hdpm 0.6.1` to the $GLUEX_TOP/.hdpm directory. 
+The following commands install `hdpm 0.7.0` to the $GLUEX_TOP/.hdpm directory. 
 
 If you have already installed `hdpm 0.6.0` or later, you can proceed to the next section.
 
 macOS users should replace `linux` with `macOS` in the following commands.
 ```
 cd $GLUEX_TOP && mkdir -p .hdpm
-curl -OL https://halldweb.jlab.org/dist/hdpm/hdpm-0.6.1.linux.tar.gz
-tar xf hdpm-0.6.1.linux.tar.gz -C .hdpm --strip-components=1
-rm hdpm-0.6.1.linux.tar.gz
+curl -OL https://halldweb.jlab.org/dist/hdpm/hdpm-0.7.0.linux.tar.gz
+tar xf hdpm-0.7.0.linux.tar.gz -C .hdpm --strip-components=1
+rm hdpm-0.7.0.linux.tar.gz
 ```
 To put hdpm in your PATH:
 ```
@@ -86,7 +86,7 @@ hdpm select <settings-id>
 ```
 To set your versions using a version XMLfile:
 ```
-hdpm select --xml https://halldweb.jlab.org/dist/version_1.30.xml
+hdpm select --xml https://halldweb.jlab.org/dist/version_2.11.xml
 ```
 
 ## Building sim-recon and its dependencies
@@ -96,19 +96,19 @@ The intermediate steps of editing and running the code being developed are not i
 
 First you do an initial build:
 ```
-hdpm build sim-recon
+hdpm install
 ```
 Then you develop a plugin (for example) and build/test it:
 ```
-hdpm build sim-recon/master/src/plugins/Analysis/myplugin
+hdpm install sim-recon/master/src/plugins/Analysis/myplugin
 hdpm clean sim-recon/master/src/plugins/Analysis/myplugin
-hdpm build sim-recon/master/src/plugins/Analysis/myplugin
+hdpm install sim-recon/master/src/plugins/Analysis/myplugin
 ```
-Next you modify other parts of the code and/or merge the master branch, before cleaning and then rebuilding the whole project:
+Next you modify other parts of the code and/or update the master branches, before cleaning and then rebuilding the whole project:
 ```
-hdpm update sim-recon
-hdpm clean sim-recon
-hdpm build sim-recon
+hdpm fetch
+hdpm clean
+hdpm install
 ```
 Then you start on a new line of development.
 
@@ -119,16 +119,16 @@ This is mainly intended for use outside of the JLab CUE.
 
 If you are working on the JLab CUE, use the [group builds instead](https://github.com/JeffersonLab/hdpm/wiki/Usage-on-JLab-CUE).  
 
-To install the latest prebuilt packages:
+To install the latest distribution of prebuilt packages:
 ```
-hdpm install
+hdpm install --dist
 ```
 Rerun this command to update.
 
-To do a development build of sim-recon against the prebuilt dependencies:
+To do a development build of sim-recon and friends against the prebuilt dependencies:
 ```
+hdpm install --dist
 hdpm install
-hdpm build sim-recon
 ```
 
 ## Setting Hall-D environment variables 

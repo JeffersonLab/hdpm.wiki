@@ -5,9 +5,7 @@ Follow the instructions for your operating system at https://docs.docker.com/eng
 ## Pulling images from repositories
 1. `docker pull quay.io/nathansparks/sim-recon-deps:<tag>`
  - tags: `centos6` and `centos7`
-2. `docker pull nathansparks/sim-recon-deps:<tag>`
- - tags: `ubuntu16`
-3. `docker pull nathansparks/sim-recon`
+2. `docker pull nathansparks/sim-recon`
  - tags: `latest` (CentOS 7)
 
 ## Running a sim-recon container

@@ -20,8 +20,8 @@ hdpm add PACKAGE...
 ### Examples
 
 ```
-1. hdpm add hd_utilities
-2. hdpm add cmake gluex_workshops
+1. hdpm add pypwa
+2. hdpm add virtualenv gluex_workshops
 3. hdpm add sim-recon   (to restore default settings)
 ```
 

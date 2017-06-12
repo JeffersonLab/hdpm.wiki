@@ -24,6 +24,7 @@ hdpm selfupdate
 ### Options
 
 ```
+      --no-check-url     Do not check URL
   -v, --version string   Request a specific version
 ```
 

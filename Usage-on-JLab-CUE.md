@@ -1,9 +1,9 @@
 # Using group builds on JLab CUE
 ## Development build
-To build `sim-recon` against the latest group builds of dependencies:
+To build `sim-recon` and friends against the latest group builds of dependencies:
 ```
 hdpm select --xml jlab-dev
-hdpm build sim-recon
+hdpm install
 ```
 ## No-build option
 To use the latest group build of sim-recon:

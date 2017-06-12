@@ -17,8 +17,8 @@ hdpm clean [PACKAGE...]
 ### Examples
 
 ```
-1. hdpm clean hdds sim-recon
-2. hdpm clean --all
+1. hdpm clean
+2. hdpm clean hdds sim-recon
 3. hdpm clean sim-recon --deps
 
 Usage:
@@ -30,7 +30,6 @@ Example:
 ### Options
 
 ```
-  -a, --all          Clean all packages in the package settings
   -d, --deps         Include dependencies
       --obliterate   Clean packages for distribution, obliterate source code!
       --rm           Remove packages not under Git/SVN version control

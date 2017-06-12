@@ -17,8 +17,8 @@ hdpm rm PACKAGE...
 ### Examples
 
 ```
-1. hdpm rm hd_utilities amptools
-2. hdpm rm cmake gluex_workshops
+1. hdpm rm amptools
+2. hdpm rm pypwa gluex_workshops
 ```
 
 ### SEE ALSO
