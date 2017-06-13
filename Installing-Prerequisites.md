@@ -35,7 +35,7 @@ sudo sh -c "apt-get update && apt-get install -y curl git dpkg-dev make g++ gcc 
 ## Mac OS X 10.10+
 cernlib and the simulation parts of sim-recon that depend on it are disabled on macOS.
 
-The first step is to install the Xcode command-line tools:
+Install `Xcode` from the App Store and then install the Xcode command-line tools:
 ```
 xcode-select --install
 ```
