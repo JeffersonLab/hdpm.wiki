@@ -43,7 +43,7 @@ Next, install [XQuartz](http://www.xquartz.org).
 
 Lastly, install Homebrew by following the instructions at http://brew.sh, and use `brew` to install the remaining prerequisites:
 ```
-brew install scons cmake gcc mariadb
+brew install scons cmake gcc mariadb boost-python
 ```
 
 Alternatively, you can manually download/install packages from the following websites:
