@@ -84,9 +84,9 @@ To select a group of package settings:
 ```
 hdpm select <settings-id>
 ```
-To set your versions using a version XMLfile:
+To set your versions using the latest version XMLfile:
 ```
-hdpm select --xml https://halldweb.jlab.org/dist/version_2.11.xml
+hdpm select --xml https://halldweb.jlab.org/dist/version.xml
 ```
 
 ## Building sim-recon and its dependencies
