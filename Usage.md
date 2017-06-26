@@ -11,16 +11,16 @@ You can find download links for the latest release at https://github.com/Jeffers
 
 x86-64 Linux and macOS binaries are available.
 
-The following commands install `hdpm 0.7.0` to the $GLUEX_TOP/.hdpm directory. 
+The following commands install `hdpm 0.7.1` to the $GLUEX_TOP/.hdpm directory. 
 
 If you have already installed `hdpm 0.6.0` or later, you can proceed to the next section.
 
 macOS users should replace `linux` with `macOS` in the following commands.
 ```
 cd $GLUEX_TOP && mkdir -p .hdpm
-curl -OL https://halldweb.jlab.org/dist/hdpm/hdpm-0.7.0.linux.tar.gz
-tar xf hdpm-0.7.0.linux.tar.gz -C .hdpm --strip-components=1
-rm hdpm-0.7.0.linux.tar.gz
+curl -OL https://halldweb.jlab.org/dist/hdpm/hdpm-0.7.1.linux.tar.gz
+tar xf hdpm-0.7.1.linux.tar.gz -C .hdpm --strip-components=1
+rm hdpm-0.7.1.linux.tar.gz
 ```
 To put hdpm in your PATH:
 ```
