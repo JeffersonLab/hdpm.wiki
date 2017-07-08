@@ -1,7 +1,14 @@
 # Working with Docker
-`hdpm` uses [Docker](https://www.docker.com/what-docker) as a tool for packaging Linux binaries for CentOS 6/7 and Ubuntu 16.04 LTS. sim-recon and its dependencies are built inside a Docker container, starting from a Linux-distribution base image, and then the relevant binaries are extracted and packaged in a tarfile. The Dockerfiles and scripts used to carry this out are located in the "docker" directory.
+`hdpm` uses [Docker](https://www.docker.com/what-docker) as a tool for packaging Linux binaries for CentOS 6/7 and Ubuntu 16.04 LTS. sim-recon and its dependencies are built inside a Docker container, starting from a Linux-distribution base image, and then the relevant binaries are extracted and packaged in a tarfile. The Dockerfiles and scripts used to carry this out are located in the **docker** directory.
 ## Installing Docker
 Follow the instructions for your operating system at https://docs.docker.com/engine/installation/.
+## Building an image
+`gxd` is a wrapper tool, located in the **docker** directory, for building images. To build the CentOS 7 sim-recon image, run
+```
+cd <path_to_hdpm>/docker
+gxd build c7
+```
+The instructions below assume you have built this image or have fetched the equivalent from a repository.
 ## Fetching an image from a repository
 `docker pull <repository>:<tag>`
 
@@ -10,7 +17,7 @@ For convenience, tag the image by running
 ```
 docker tag <repository>:<tag> sim-recon
 ``` 
-The command for running a container can grow very long; it is useful to wrap it in a bash function. In the "docker" directory, there is a script called "shortcuts.sh". Go to your work directory and source the shortcuts script:
+The command for running a container can grow very long; it is useful to wrap it in a bash function. In the **docker** directory, there is a script called **shortcuts.sh**. Go to your work directory and source the shortcuts script:
 - `cd <work_directory>`
 - Switch to a `bash` shell if needed.
 - `source <path_to_hdpm>/docker/shortcuts.sh`
