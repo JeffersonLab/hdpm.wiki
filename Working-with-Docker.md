@@ -3,7 +3,7 @@
 ## Installing Docker
 Follow the instructions for your operating system at https://docs.docker.com/engine/installation/.
 ## Building an image
-`gxd` is a wrapper tool, located in the **docker** directory, for building images. To build the CentOS 7 sim-recon image, run
+`gxd` is a wrapper tool, located in the **docker** directory, for building images. Build the CentOS 7 sim-recon image by running
 ```
 cd <path_to_hdpm>/docker
 gxd build c7
