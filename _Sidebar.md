@@ -5,3 +5,4 @@
 * [Commands](https://github.com/JeffersonLab/hdpm/wiki/hdpm)
 * [Package Settings](https://github.com/JeffersonLab/hdpm/wiki/Package-Settings)
 * [Working with Docker](https://github.com/JeffersonLab/hdpm/wiki/Working-with-Docker)
+* [Building HDPM](https://github.com/JeffersonLab/hdpm/wiki/Building-HDPM)
