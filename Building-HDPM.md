@@ -4,18 +4,23 @@ HDPM is written using the [**_go_** programming language](https://golang.org/) s
 
 HDPM requires a few prerequisites in the form of **_go_** packages be installed. The system will install these to a directory tree pointed to by your GOPATH environment variable. If this is not set, then it defaults to _~/go_ . I set mine to a working directory on my laptop, but this is just personal preference.
 
-For hdpm 0.7.2 the three prerequisite packages can be installed with:
+For hdpm 0.7.2 the four prerequisite packages can be installed with:
 
-`go get github.com/cpuguy83/go-md2man github.com/spf13/cobra github.com/spf13/pflag gopkg.in/yaml.v2` 
+* `go get github.com/cpuguy83/go-md2man`
+* `go get github.com/spf13/cobra`
+* `go get github.com/spf13/pflag`
+* `go get gopkg.in/yaml.v2` 
 
+These can also be installed all at once with a single _go get_ command.
 Similarly, you can install the **_hdpm_** source itself with:
 
-`go get github.com/JeffersonLab/hdpm`
+* `go get github.com/JeffersonLab/hdpm`
 
-In fact you could combine those into a single command, but separating them may be a little cleaner since the prerequisites won't need to be re-installed if you wish to rebuild **_hdpm_**. It is important though that the _hdpm_ source be in the directory tree pointed to by GOPATH. Specifically, it needs to be in _$GOPATH/src/github.com/JeffersonLab/hdpm_ since it will look for the _hdpm/cmd_ directory using GOPATH.
+It is important that the _hdpm_ source be in the directory tree pointed to by GOPATH. Specifically, it needs to be in _$GOPATH/src/github.com/JeffersonLab/hdpm_ since it will look for the _hdpm/cmd_ directory using GOPATH.
 
 To build the executable, use the **_go_** program itself:
 
-`go build -o hdpm main.go`
+* `cd $GOPATH/src/github.com/JeffersonLab/hdpm`
+* `go build -o hdpm main.go`
 
 This can now be placed in some directory that is in your PATH so you can use it. The other source can be discarded if you like since everything is now contained in the _hdpm_ executable binary.
