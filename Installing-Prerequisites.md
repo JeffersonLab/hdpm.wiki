@@ -29,7 +29,7 @@ sudo sh -c "apt-get update && apt-get install -y curl git dpkg-dev make g++ gcc 
    python-dev cmake scons gfortran xutils-dev libxt-dev libboost-python-dev \
    liblapack-dev libblas-dev libmotif-dev expect libgl1-mesa-dev libxmu-dev \
    libxi-dev libglew-dev libmysqlclient-dev sqlite3 libsqlite3-dev libbz2-dev \
-   libgsl-dev \
+   libgsl-dev autoconf libtool \
    && ln -s make /usr/bin/gmake \
    && ln -s liblapack.a /usr/lib/liblapack3.a"
 ```
